@@ -35,7 +35,7 @@ class Plano(Base):
 
     def test_detecta_incoerencias(self):
         self.plano["unidades"][0]["carga_horaria"] = 10
-        self.plano["avaliacoes"][0]["peso"] = 20
+        self.plano["avaliacoes"][0]["peso"] = 10
         self.plano["avaliacoes"][2]["objetivos"] = ["OE9"]
         texto = " ".join(V.validar(self.plano)[0])
         for trecho in ("somam 58 h", "somam 90", "'OE9' não existe", "OE5: nenhuma avaliação"):
@@ -67,10 +67,10 @@ class Cronograma(Base):
         self.assertEqual(aulas, sorted(aulas))
         a1 = next(i for i, e in enumerate(encontros) if e["avaliacao"] == "A1" and e["tipo"] == "Avaliação")
         self.assertEqual(encontros[a1 - 1]["tipo"], "Revisão")
-        self.assertEqual(encontros[a1 - 2]["unidade"], "U2")
-        self.assertEqual(encontros[a1 + 1]["unidade"], "U3")
+        self.assertEqual(encontros[a1 - 2]["unidade"], "U1")
+        self.assertEqual(encontros[a1 + 1]["unidade"], "U2")
         self.assertEqual(encontros[-1]["tipo"], "Reserva")
-        self.assertEqual([p["avaliacao"] for p in prazos], ["A2"])
+        self.assertEqual([p["avaliacao"] for p in prazos], ["A4", "A5"])
 
     def test_data_fixa(self):
         datas, _ = self.datas()

@@ -7,7 +7,7 @@ Unidade Curricular: **[PREENCHER] - Segurança de Aplicações**\
 Período / Eixo / Ciclo: **[PREENCHER]**\
 Turno: **[PREENCHER]**\
 Currículo: **[PREENCHER]**\
-Unidade Curricular Extensionista: **Não**\
+Unidade Curricular Extensionista: **Não**
 
 ## Carga Horária
 

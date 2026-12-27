@@ -13,7 +13,7 @@ Unidade Curricular: **{{codigo}} - {{disciplina}}**\
 Período / Eixo / Ciclo: **{{periodo_do_curso}}**\
 Turno: **{{turno}}**\
 Currículo: **{{curriculo}}**\
-Unidade Curricular Extensionista: **{{sim_ou_nao}}**\
+Unidade Curricular Extensionista: **{{sim_ou_nao}}**
 
 ## Carga Horária
 
