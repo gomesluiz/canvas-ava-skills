@@ -2,7 +2,7 @@
 
 O modelo padrão tem: identificação, carga horária, ementa, objetivos, métodos didáticos, unidades, processo de avaliação, observações e bibliografias com justificativa. **Você pode mudar tudo, quando quiser, conversando.**
 
-> As regras de pontos, nota mínima, frequência e reavaliação do padrão são um exemplo. Confira com as normas da sua instituição.
+> Nota mínima, frequência e reavaliação vêm em branco, porque mudam de uma instituição para outra. Informe as suas na conversa ou grave-as no seu modelo, para não repetir a cada plano. A distribuição dos 100 pontos é um exemplo que você pode mudar.
 
 ## Jeito mais fácil: peça
 
@@ -11,7 +11,7 @@ O modelo padrão tem: identificação, carga horária, ementa, objetivos, métod
 | Ver o modelo atual | "Mostre o modelo de plano de ensino" |
 | Tirar uma parte | "Tire a seção Observações do modelo" |
 | Criar uma parte | "Inclua no modelo uma seção sobre uso de inteligência artificial" |
-| Mudar uma regra | "No modelo, a nota mínima passa a ser 70" |
+| Gravar suas regras | "No modelo, a nota mínima é 70 e a frequência mínima é 75%" |
 | Usar o da sua instituição | Anexe o Word ou PDF e escreva "Use este arquivo como modelo" |
 
 A IA mostra o que mudou e entrega um arquivo chamado `modelo-plano.md`. Guarde esse arquivo.

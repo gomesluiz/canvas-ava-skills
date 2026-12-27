@@ -54,7 +54,7 @@ A disciplina {{disciplina}} adotará uma abordagem metodológica diversificada, 
 
 ## Processo de Avaliação
 
-<!-- Regras de pontuação e aprovação: confira com as normas da sua instituição. -->
+<!-- Regras de aprovação e reavaliação: use só o que o docente informar. Sem a informação, escreva [PREENCHER]; nunca sugira valores. Se não houver reavaliação, remova o parágrafo. -->
 
 A avaliação da disciplina compreenderá provas teóricas e trabalhos práticos sobre todo o conteúdo semestral. A pontuação total (100 pontos) será distribuída da seguinte forma:
 
@@ -64,10 +64,10 @@ A avaliação da disciplina compreenderá provas teóricas e trabalhos práticos
 
 Para a aprovação, o aluno deverá cumprir ambos os requisitos:
 
-- Obter Nota Final igual ou superior a 60 pontos (soma de AT, AP e ADA);
-- Ter frequência mínima de 75% nas aulas presenciais.
+- Obter Nota Final igual ou superior a {{nota_minima}} pontos (soma de AT, AP e ADA);
+- Ter frequência mínima de {{frequencia_minima}}% nas aulas presenciais.
 
-O aluno que não alcançar a pontuação mínima para ser aprovado terá a oportunidade de realizar uma Reavaliação (RE). Esta prova, que vale 100 pontos, abordará todo o conteúdo da disciplina e será aplicada aos alunos que, ao longo do semestre, tiverem acumulado um total de pontos (AT+AP+ADA) igual ou superior a 30 e inferior a 60. Nesses casos, a Nota Final será calculada como a média aritmética entre o total de pontos acumulado e a pontuação obtida na Reavaliação (RE).
+O aluno que não alcançar a pontuação mínima para ser aprovado terá a oportunidade de realizar uma Reavaliação (RE). Esta prova, que vale {{pontos_da_reavaliacao}} pontos, abordará todo o conteúdo da disciplina e será aplicada aos alunos que, ao longo do semestre, tiverem acumulado um total de pontos (AT+AP+ADA) igual ou superior a {{minimo_para_reavaliacao}} e inferior a {{nota_minima}}. Nesses casos, a Nota Final será calculada como {{calculo_da_nota_final}}.
 
 ## Observações
 

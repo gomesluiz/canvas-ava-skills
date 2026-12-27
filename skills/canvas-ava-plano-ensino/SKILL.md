@@ -40,7 +40,7 @@ Liste cada tópico da ementa. Essa lista é o controle de cobertura: ao final, t
 Siga `references/metodo-unidades.md`. Resultado: unidades com título curto, subtópicos de um ou dois encontros, objetivos, horas, estratégia e produto do estudante. A soma das horas deve ser igual à carga horária total e já inclui o tempo das avaliações.
 
 ### 4. Ponto de validação
-Mostre objetivos e unidades em uma tabela curta, com uma alternativa de divisão e a diferença entre as duas. Pergunte qual usar e pare. Pule esta parada somente se o usuário pediu o plano completo de uma vez.
+Mostre objetivos e unidades em uma tabela curta, com uma alternativa de divisão e a diferença entre as duas. Pergunte qual usar. Na mesma mensagem, peça as regras de aprovação que o modelo deixar em branco (nota mínima, frequência, reavaliação) e pare. Pule esta parada somente se o usuário pediu o plano completo de uma vez.
 
 ### 5. Escolher os métodos
 Para cada unidade, escolha uma ou duas estratégias em `references/metodologias-ativas.md`, coerentes com o nível de Bloom dos objetivos.

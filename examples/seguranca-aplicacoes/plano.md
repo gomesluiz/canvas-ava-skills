@@ -58,10 +58,10 @@ A avaliação da disciplina compreenderá provas teóricas e trabalhos práticos
 
 Para a aprovação, o aluno deverá cumprir ambos os requisitos:
 
-- Obter Nota Final igual ou superior a 60 pontos (soma de AT, AP e ADA);
-- Ter frequência mínima de 75% nas aulas presenciais.
+- Obter Nota Final igual ou superior a [PREENCHER] pontos (soma de AT, AP e ADA);
+- Ter frequência mínima de [PREENCHER]% nas aulas presenciais.
 
-O aluno que não alcançar a pontuação mínima para ser aprovado terá a oportunidade de realizar uma Reavaliação (RE). Esta prova, que vale 100 pontos, abordará todo o conteúdo da disciplina e será aplicada aos alunos que, ao longo do semestre, tiverem acumulado um total de pontos (AT+AP+ADA) igual ou superior a 30 e inferior a 60. Nesses casos, a Nota Final será calculada como a média aritmética entre o total de pontos acumulado e a pontuação obtida na Reavaliação (RE).
+O aluno que não alcançar a pontuação mínima para ser aprovado terá a oportunidade de realizar uma Reavaliação (RE). Esta prova, que vale [PREENCHER] pontos, abordará todo o conteúdo da disciplina e será aplicada aos alunos que, ao longo do semestre, tiverem acumulado um total de pontos (AT+AP+ADA) igual ou superior a [PREENCHER] e inferior a [PREENCHER]. Nesses casos, a Nota Final será calculada como [PREENCHER].
 
 ## Observações
 
