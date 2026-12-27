@@ -45,14 +45,16 @@ python3 install.py --destino /caminho  # outro agente
 
 Para atualizar, rode `git pull` e repita o comando com `--atualizar`. Isso substitui a pasta de cada skill, inclusive suas edições. Use `--simular` para ver antes o que será feito.
 
-## Adaptar o modelo de plano
+## Personalizar o modelo de plano
 
-Edite `skills/canvas-ava-plano-ensino/assets/modelo-plano.md` e reinstale com `--atualizar`. Seções marcadas como OPCIONAL podem ser removidas.
+O modelo é seu: peça mudanças na conversa, anexe o da sua instituição ou edite o arquivo. O [guia de personalização](PERSONALIZAR.md) mostra como e como tornar a mudança permanente. O padrão está em [modelo-plano.md](skills/canvas-ava-plano-ensino/assets/modelo-plano.md).
+
+Não edite o arquivo dentro da skill instalada, pois a atualização o substitui. Salve o seu em `~/.canvas-ava/modelo-plano.md`.
 
 ## Limites
 
 - Só feriados nacionais são calculados. Informe feriados locais e recessos.
-- A verificação de obras usa BrasilAPI, Open Library, Google Books e Crossref, e envia apenas o ISBN ou o DOI. Em ambientes sem internet, use `--offline`: tudo ficará como `[VERIFICAR]`.
+- A verificação de obras usa BrasilAPI, Open Library, Google Books e Crossref, e envia apenas o ISBN, o ISSN ou o DOI. Em ambientes sem internet, use `--offline`: tudo ficará como `[VERIFICAR]`.
 - Não coloque dados pessoais de estudantes nos planos ou nas conversas.
 
 ## Desenvolvimento

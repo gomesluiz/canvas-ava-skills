@@ -12,6 +12,8 @@ Each skill does one job, works on its own, and returns a **draft for the instruc
 | [canvas-ava-cronograma](skills/canvas-ava-cronograma/SKILL.md) | Units and exams → class calendar, skipping Brazilian national holidays |
 | [canvas-ava-bibliografia](skills/canvas-ava-bibliografia/SKILL.md) | Suggests and verifies readings, formatted in ABNT style |
 
+The course plan template is fully customizable: see [PERSONALIZAR.md](PERSONALIZAR.md) (in Portuguese).
+
 ## Install
 
 **No terminal needed:** in Claude, open *Plugins > Add > Add marketplace* and paste `https://github.com/gomesluiz/canvas-ava-skills`. For Gemini and Microsoft 365 Copilot, follow the [step-by-step guide](INSTALAR.md) (in Portuguese). For ChatGPT (eligible plans), upload the ZIPs from [Releases](https://github.com/gomesluiz/canvas-ava-skills/releases/latest) under *Skills > Add*.

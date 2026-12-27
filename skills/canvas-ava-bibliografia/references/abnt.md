@@ -3,10 +3,13 @@
 Resumo para os casos desta skill. Em caso de dúvida, vale a edição vigente da norma ou o manual da sua biblioteca.
 
 ## Livro
-SOBRENOME, Nome. **Título**: subtítulo. 3. ed. Cidade: Editora, ano.
+SOBRENOME, Nome. **Título**: subtítulo. 3. ed. Cidade: Editora, ano. E-book. ISBN 0000000000000.
 
 ## Artigo
 SOBRENOME, Nome. Título do artigo. **Nome do Periódico**, Cidade, v. 10, n. 2, p. 15-30, ano. DOI: 10.xxxx/xxxxx.
+
+## Periódico inteiro
+NOME DO PERIÓDICO. Cidade: Editora, ano de início-. ISSN 0000-0000. Disponível em: https://... Acesso em: 5 mar. 2027.
 
 ## On-line
 Acrescente ao final: Disponível em: https://... Acesso em: 5 mar. 2027.

@@ -6,14 +6,14 @@ description: "Para o AVA Canvas LMS (não é o Canva de apresentações). Indica
 # Bibliografia básica e complementar
 
 Entrega padrão, salvo pedido diferente:
-- **básica:** 3 livros e 1 artigo;
-- **complementar:** 4 livros e 1 artigo.
+- **básica:** 3 livros e 1 artigo ou periódico;
+- **complementar:** 4 livros e 1 artigo ou periódico.
 
 ## Regra principal
 
 Modelos de linguagem inventam referências plausíveis. Por isso:
 - nunca apresente uma obra como confirmada sem ter consultado uma fonte nesta conversa;
-- nunca complete de memória ISBN, DOI, edição, ano, páginas ou link. Deixe o campo vazio;
+- nunca complete de memória ISBN, ISSN, DOI, edição, ano, páginas ou link. Deixe o campo vazio;
 - marque toda obra não confirmada com `[VERIFICAR]`;
 - só afirme que a obra está na biblioteca se ela constar do catálogo consultado.
 
@@ -37,7 +37,7 @@ Nesta ordem de preferência: catálogo fornecido, obras que o docente já adota,
 - As básicas cobrem juntas a maior parte da ementa.
 - Prefira edições recentes. Em tecnologia, justifique obras com mais de 10 anos (clássicos são válidos).
 - Prefira português na graduação. Prefira artigos de acesso aberto.
-- Escreva uma linha de justificativa por obra, citando as unidades atendidas.
+- Escreva uma justificativa de 3 a 5 frases por obra: o que ela cobre, a quais unidades atende e por que serve a esta turma. Baseie-se no que foi consultado; não invente capítulos nem elogie sem motivo.
 
 ### 3. Registrar
 Crie `referencias.json` conforme `references/formato-referencias.md`.
@@ -50,7 +50,7 @@ python3 scripts/verificar_referencias.py CAMINHO/referencias.json \
   --catalogo CAMINHO/catalogo.csv --saida CAMINHO/bibliografia.md
 ```
 
-O script confere o ISBN e o DOI em bases públicas, compara título e autor, procura a obra no catálogo e formata em ABNT. `--catalogo` é opcional; `--offline` pula as consultas à internet.
+O script confere ISBN, ISSN e DOI em bases públicas, compara título e autor, procura a obra no catálogo e formata em ABNT. `--catalogo` é opcional; `--offline` pula as consultas à internet.
 
 | Situação | O que fazer |
 |---|---|
@@ -65,7 +65,9 @@ Nunca edite a situação à mão para "resolver" um alerta.
 **Sem execução de código:** se houver busca na web, abra a página da editora, da biblioteca ou do DOI e informe o link consultado para cada obra. Sem busca, marque todas com `[VERIFICAR]` e sugira termos de pesquisa por unidade. Formate com `references/abnt.md`.
 
 ### 5. Apresentar
-Mostre as listas básica e complementar em ABNT, em ordem alfabética, e uma tabela com obra, unidades, situação, disponibilidade no acervo e justificativa.
+Mostre as bibliografias básica e complementar em ordem alfabética. Cada obra traz descrição em ABNT, tipo (como LIVRO ELETRÔNICO ou CONSTA NO ACERVO) e justificativa. Se o modelo de plano do usuário usar outro formato, siga-o.
+
+Depois, mostre a tabela de conferência. Ela serve ao docente e não vai para o plano.
 
 ## Encerramento
 
@@ -73,6 +75,6 @@ Termine com:
 1. quantas obras foram confirmadas e quantas faltam conferir;
 2. unidades sem cobertura;
 3. disponibilidade no acervo, ou o aviso de que não foi verificada;
-4. oferta de copiar a lista para a seção "Bibliografia" do `plano.md`.
+4. oferta de copiar as obras para as seções de bibliografia do `plano.md`.
 
 Escreva em português do Brasil, em tom próximo. Trate o resultado como rascunho até o docente aprovar.

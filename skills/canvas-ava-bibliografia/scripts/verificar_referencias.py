@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Verifica referências (ISBN, DOI, acervo) e formata em ABNT.
+"""Verifica referências (ISBN, ISSN, DOI, acervo) e formata em ABNT.
 
 Só biblioteca padrão. Consulta BrasilAPI, Open Library, Google Books e Crossref,
-enviando apenas o ISBN ou o DOI. Saída: 0 = gerado, 1 = entrada inválida.
+enviando apenas o ISBN, o ISSN ou o DOI. Saída: 0 = gerado, 1 = entrada inválida.
 """
 import argparse
 import csv
@@ -18,8 +18,9 @@ from difflib import SequenceMatcher
 
 MESES = ["jan.", "fev.", "mar.", "abr.", "maio", "jun.",
          "jul.", "ago.", "set.", "out.", "nov.", "dez."]
-META = {("basica", "livro"): 3, ("basica", "artigo"): 1,
-        ("complementar", "livro"): 4, ("complementar", "artigo"): 1}
+TIPOS = ("livro", "artigo", "periodico")
+META = {("basica", "livro"): 3, ("basica", "artigo ou periódico"): 1,
+        ("complementar", "livro"): 4, ("complementar", "artigo ou periódico"): 1}
 
 
 def normalizar(texto):
@@ -38,6 +39,12 @@ def isbn_valido(isbn):
     if re.fullmatch(r"97[89]\d{10}", s):
         return sum(int(c) * (3 if i % 2 else 1) for i, c in enumerate(s)) % 10 == 0
     return False
+
+
+def issn_valido(issn):
+    s = isbn_limpo(issn)
+    return bool(re.fullmatch(r"\d{7}[\dX]", s)) and sum(
+        (8 - i) * (10 if c == "X" else int(c)) for i, c in enumerate(s)) % 11 == 0
 
 
 def isbn13(isbn):
@@ -105,6 +112,16 @@ def consultar_doi(doi, buscar=buscar_json):
     } if m.get("title") else None
 
 
+def consultar_issn(issn, buscar=buscar_json):
+    try:
+        d = buscar(f"https://api.crossref.org/journals/{issn[:4]}-{issn[4:]}")
+    except OSError:
+        yield "Crossref", False
+        return
+    m = (d or {}).get("message") or {}
+    yield "Crossref", {"titulo": m["title"], "subtitulo": "", "autores": []} if m.get("title") else None
+
+
 def doi_limpo(doi):
     return re.sub(r"^(https?://(dx\.)?doi\.org/|doi:\s*)", "", str(doi or "").strip(), flags=re.I)
 
@@ -143,6 +160,13 @@ def verificar(ref, offline=False, buscar=buscar_json):
         if not isbn_valido(codigo):
             return "DIVERGENTE", "ISBN com dígito verificador inválido"
         consulta = consultar_isbn
+    elif ref["tipo"] == "periodico":
+        codigo = isbn_limpo(ref.get("issn"))
+        if not codigo:
+            return "VERIFICAR", "Sem ISSN"
+        if not issn_valido(codigo):
+            return "DIVERGENTE", "ISSN com dígito verificador inválido"
+        consulta = consultar_issn
     else:
         codigo = doi_limpo(ref.get("doi"))
         if not codigo:
@@ -159,6 +183,8 @@ def verificar(ref, offline=False, buscar=buscar_json):
             continue
         pares = ((ref["titulo"], ref.get("subtitulo", "")), (registro["titulo"], registro["subtitulo"]))
         iguais = titulos_iguais(*pares)
+        if ref["tipo"] == "periodico" and iguais:
+            return "CONFIRMADA", fonte
         if (iguais or titulo_abreviado(*pares)) and autor_confere(ref, registro):
             return "CONFIRMADA", fonte
         if iguais and not registro["autores"]:
@@ -206,6 +232,16 @@ def ponto(texto):
     return texto if texto.endswith((".", "?", "!")) else texto + "."
 
 
+def rotulo(ref, acervo):
+    if ref["tipo"] == "periodico":
+        return "PERIÓDICO ON-LINE" if ref.get("url") else "PERIÓDICO"
+    if ref["tipo"] == "artigo":
+        return "ARTIGO"
+    if ref.get("suporte") == "eletronico":
+        return "LIVRO ELETRÔNICO"
+    return "CONSTA NO ACERVO" if acervo.startswith("Sim") else "LIVRO"
+
+
 def abnt(ref):
     autores = ref.get("autores") or []
     nomes = "; ".join(autores) if len(autores) <= 3 else f"{autores[0]} *et al.*"
@@ -217,6 +253,15 @@ def abnt(ref):
         if str(ref.get("edicao") or "1") != "1":
             partes.append(f"{ref['edicao']}. ed.")
         partes.append(f"{ref.get('local') or '[S. l.]'}: {ref.get('editora') or '[s. n.]'}, {ano}.")
+        if ref.get("suporte") == "eletronico":
+            partes.append("E-book.")
+        if ref.get("isbn"):
+            partes.append(f"ISBN {isbn_limpo(ref['isbn'])}.")
+    elif ref["tipo"] == "periodico":
+        partes = [ponto(titulo.upper()),
+                  f"{ref.get('local') or '[S. l.]'}: {ref.get('editora') or '[s. n.]'}, {ano}-."]
+        if ref.get("issn"):
+            partes.append(f"ISSN {ref['issn']}.")
     else:
         partes.append(ponto(titulo + (f": {sub}" if sub else "")))
         campos = [f"**{ref.get('periodico') or '[PERIÓDICO]'}**", ref.get("local") or "[S. l.]"]
@@ -239,9 +284,9 @@ def conferir(refs):
     for i, r in enumerate(refs, 1):
         if not isinstance(r, dict) or not r.get("titulo"):
             raise ValueError(f"obra {i}: falta 'titulo'")
-        if (r.get("grupo"), r.get("tipo")) not in META:
+        if r.get("grupo") not in ("basica", "complementar") or r.get("tipo") not in TIPOS:
             raise ValueError(f"obra {i}: 'grupo' deve ser basica ou complementar, "
-                             "e 'tipo', livro ou artigo")
+                             "e 'tipo', livro, artigo ou periodico")
         if not isinstance(r.get("autores", []), list):
             raise ValueError(f"obra {i}: 'autores' deve ser uma lista")
         if r.get("acesso"):
@@ -253,18 +298,18 @@ def relatorio(refs, resultados):
                    key=lambda x: normalizar((x[0].get("autores") or [x[0]["titulo"]])[0]))
     linhas = ["# Bibliografia"]
     for grupo, titulo in (("basica", "Básica"), ("complementar", "Complementar")):
-        linhas += ["", f"## {titulo}", ""]
-        for ref, (situacao, _, _) in itens:
+        linhas += ["", f"## Bibliografia {titulo}"]
+        for ref, (situacao, _, acervo) in itens:
             if ref["grupo"] == grupo:
                 marca = "" if situacao == "CONFIRMADA" else " `[VERIFICAR]`"
-                linhas += [abnt(ref) + marca, ""]
-        linhas.pop()
-    linhas += ["", "## Conferência", "",
-               "| Obra | Unidades | Situação | Detalhe | Acervo | Justificativa |",
-               "|---|---|---|---|---|---|"]
+                linhas += ["", "**Descrição da Bibliografia**", "", abnt(ref) + marca, "",
+                           rotulo(ref, acervo), "", "**Justificativa da Bibliografia**", "",
+                           ref.get("justificativa") or "[PREENCHER]"]
+    linhas += ["", "## Conferência (não copiar para o plano)", "",
+               "| Obra | Unidades | Situação | Detalhe | Acervo |", "|---|---|---|---|---|"]
     for ref, (situacao, detalhe, acervo) in itens:
         campos = [ref["titulo"], ", ".join(ref.get("unidades", [])) or "-", situacao, detalhe,
-                  acervo, ref.get("justificativa") or "-"]
+                  acervo]
         linhas.append("| " + " | ".join(str(c).replace("|", "\\|") for c in campos) + " |")
     return "\n".join(linhas) + "\n"
 
@@ -290,9 +335,9 @@ def main():
     for r, (situacao, detalhe, acervo) in zip(refs, resultados):
         print(f"{situacao}: {r['titulo']} ({detalhe}; acervo: {acervo})")
     for (grupo, tipo), meta in META.items():
-        n = sum(r["grupo"] == grupo and r["tipo"] == tipo for r in refs)
+        n = sum(r["grupo"] == grupo and (r["tipo"] == "livro") == (tipo == "livro") for r in refs)
         if n != meta:
-            print(f"AVISO: {grupo}: {n} {tipo}(s); o padrão é {meta}.")
+            print(f"AVISO: {grupo}: {n} {tipo}; o padrão é {meta}.")
     print(f"OK: arquivo gerado em {args.saida}")
     return 0
 

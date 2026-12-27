@@ -13,9 +13,9 @@ Obrigatórias:
 - `plano.json` (veja `references/formato-plano.md`) ou uma lista de unidades com horas e avaliações;
 - data de início e de fim do período;
 - dias da semana das aulas;
-- duração de cada encontro, **na mesma unidade da carga horária** (hora-aula ou hora-relógio).
+- duração de cada encontro, **na mesma unidade da carga horária** (horas-aula, no `plano.json`).
 
-Opcionais: feriados locais, recessos, datas fixas de prova, encontros de reserva, aulas de revisão.
+Opcionais: data da reavaliação, feriados locais, recessos, datas fixas de prova, encontros de reserva, aulas de revisão.
 
 Peça as obrigatórias que faltarem em uma única mensagem. Pergunte também por feriados municipais, estaduais e recesso acadêmico, pois eles não são calculados. Nunca suponha as datas do período letivo.
 
@@ -36,7 +36,7 @@ python3 scripts/gerar_cronograma.py CAMINHO/plano.json \
 | `--sem-aula 2027-03-19,2027-04-05:2027-04-09` | exclui datas ou intervalos |
 | `--fixar A1=2027-04-14` | fixa a data de uma avaliação em aula (repita para outras) |
 | `--revisao` | reserva o encontro anterior a cada avaliação em aula |
-| `--reserva 1` | encontros livres no final (padrão: 1) |
+| `--reserva 1` | encontros livres no final, para reposição ou reavaliação (padrão: 1) |
 | `--manter-facultativos` | dá aula no Carnaval, na Quarta de Cinzas e em Corpus Christi |
 
 2. O script pula os feriados nacionais e cria `cronograma.md`, `cronograma.csv` e `cronograma.json`.
@@ -72,6 +72,6 @@ Termine com:
 1. total de encontros e horas, comparado com a carga horária;
 2. datas removidas e o motivo;
 3. **Pontos para sua revisão**, no máximo cinco;
-4. oferta de copiar a tabela para a seção "Cronograma" do `plano.md`.
+4. se o `plano.md` tiver uma seção de cronograma, oferta de copiar a tabela para ela. Se não tiver, o cronograma fica como documento separado.
 
 Escreva em português do Brasil, com datas em DD/MM/AAAA. Trate o resultado como rascunho até o docente aprovar.

@@ -15,6 +15,7 @@ Lista de obras em UTF-8. Deixe vazio (`""`) o que não foi confirmado.
     "editora": "Editora",
     "ano": 2024,
     "isbn": "",
+    "suporte": "eletronico",
     "unidades": ["U1", "U2"],
     "justificativa": "Por que esta obra atende às unidades."
   },
@@ -39,7 +40,9 @@ Lista de obras em UTF-8. Deixe vazio (`""`) o que não foi confirmado.
 ```
 
 - `grupo`: `basica` ou `complementar`.
-- `tipo`: `livro` ou `artigo`.
+- `tipo`: `livro`, `artigo` ou `periodico` (a revista inteira). Em `periodico`, use `titulo`, `local`, `editora`, `ano` (de início), `issn`, `url` e `acesso`, sem `autores`.
+- `suporte`: em livros, `eletronico` ou `impresso`.
+- `justificativa`: parágrafo de 3 a 5 frases.
 - `acesso`: data da consulta em AAAA-MM-DD; use junto com `url`.
 
 ## Catálogo da biblioteca (CSV)

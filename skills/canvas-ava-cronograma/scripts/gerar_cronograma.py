@@ -191,7 +191,7 @@ def gerar(plano, datas, horas, fixas=None, revisao=False, reserva=1):
                     fila.append(avaliacao(a, "Revisão"))
                 fila.append(avaliacao(a))
     fila += [{"tipo": "Reserva", "unidade": "", "avaliacao": "",
-              "conteudo": "Reserva: reposição, segunda chamada ou encerramento",
+              "conteudo": "Reserva: reposição, segunda chamada ou reavaliação",
               "objetivos": []} for _ in range(reserva)]
 
     proximos = iter(fila)

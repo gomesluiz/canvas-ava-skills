@@ -19,10 +19,10 @@ Em caso de empate, prefira pré-requisito.
 
 | Carga horária | Unidades |
 |---|---|
-| até 30 h | 3 |
-| 31 a 60 h | 4 |
-| 61 a 80 h | 4 ou 5 |
-| acima de 80 h | 5 ou 6 |
+| até 30 | 3 ou 4 |
+| 31 a 60 | 4 a 6 |
+| 61 a 80 | 5 a 8 |
+| acima de 80 | 6 a 10 |
 
 É um ponto de partida. A capacidade da unidade pesa mais que a tabela.
 
@@ -45,7 +45,7 @@ Desdobrar não é acréscimo: use `[ACRÉSCIMO]` só para assunto que a ementa n
 Toda unidade termina com algo que o estudante produz: relatório, código, diagrama, parecer. Sem produto, a unidade provavelmente é só uma lista de conteúdo.
 
 ## Sinais de problema
-- Unidade chamada "Introdução" ou "Tópicos avançados": o título não diz a capacidade.
+- Título genérico, como "Introdução" ou "Tópicos emergentes": aceite só se os tópicos disserem o que será ensinado.
 - Unidade com mais de 40% das horas: divida.
 - Unidade com um só tópico teórico: junte a outra.
 - Objetivo de nível Criar apenas na última semana: comece o projeto antes.

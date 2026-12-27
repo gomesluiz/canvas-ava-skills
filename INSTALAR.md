@@ -64,7 +64,7 @@ No Copilot, os cálculos são feitos pelo próprio modelo. Confira somas e datas
 
 Abra uma conversa **nova** (no Copilot, abra o agente) e envie:
 
-> Crie o plano de ensino de uma disciplina de graduação de 60 horas. Ementa: Fundamentos de segurança da informação. Criptografia. Segurança em aplicações web. Resposta a incidentes.
+> Crie o plano de ensino de uma disciplina de graduação de 60 horas-aula. Ementa: Fundamentos de segurança da informação. Criptografia. Segurança em aplicações web. Resposta a incidentes.
 
 Funcionou se a resposta trouxer objetivos numerados (OE1, OE2...) e perguntar qual divisão de unidades você prefere.
 
@@ -77,6 +77,8 @@ Depois, é só conversar:
 | Bibliografia | "Indique a bibliografia deste plano" |
 
 Na bibliografia, obras com `[VERIFICAR]` precisam ser conferidas por você na biblioteca ou no site da editora. Isso é comum no Gemini e no Copilot e pode ocorrer no Claude, porque a ferramenta nem sempre tem acesso às bases de livros.
+
+O modelo do plano de ensino pode ser alterado quando você quiser: veja [como personalizar](PERSONALIZAR.md).
 
 O resultado é sempre um rascunho. Revise antes de usar e não envie dados pessoais de estudantes.
 

@@ -150,13 +150,31 @@ class Bibliografia(unittest.TestCase):
 
     def test_abnt(self):
         self.assertEqual(B.abnt(self.livro),
-                         "SILVA, Ana. **Obra de Teste**: um guia. 2. ed. Recife: Exemplo, 2024.")
+                         "SILVA, Ana. **Obra de Teste**: um guia. 2. ed. Recife: Exemplo, 2024. ISBN 9780132350884.")
         artigo = {"tipo": "artigo", "autores": ["SILVA, A."], "titulo": "Um artigo", "periodico": "Revista X",
                   "volume": "3", "paginas": "1-9", "ano": 2020, "doi": "https://doi.org/10.1/x",
                   "url": "https://exemplo.org", "acesso": "2027-03-05"}
         self.assertEqual(B.abnt(artigo),
                          "SILVA, A. Um artigo. **Revista X**, [S. l.], v. 3, p. 1-9, 2020. DOI: 10.1/x. "
                          "Disponível em: https://exemplo.org. Acesso em: 5 mar. 2027.")
+
+    def test_periodico(self):
+        r = {"grupo": "basica", "tipo": "periodico", "titulo": "Revista de Teste", "local": "Recife",
+             "editora": "Exemplo", "ano": 1991, "issn": "1793-6403", "url": "https://exemplo.org",
+             "acesso": "2027-03-05"}
+        self.assertEqual(B.abnt(r), "REVISTA DE TESTE. Recife: Exemplo, 1991-. ISSN 1793-6403. "
+                                    "Disponível em: https://exemplo.org. Acesso em: 5 mar. 2027.")
+        self.assertEqual(B.verificar(r, buscar=lambda u: {"message": {"title": "Revista de Teste"}})[0], "CONFIRMADA")
+        self.assertEqual(B.verificar(r, buscar=lambda u: {"message": {"title": "Outra"}})[0], "DIVERGENTE")
+        self.assertEqual(B.verificar({**r, "issn": "1793-6404"})[0], "DIVERGENTE")
+
+    def test_relatorio_segue_o_modelo(self):
+        ref = {**self.livro, "suporte": "eletronico", "justificativa": "Cobre a unidade 1."}
+        texto = B.relatorio([ref], [("CONFIRMADA", "x", "Não verificado")])
+        for trecho in ("## Bibliografia Básica", "E-book. ISBN 9780132350884.", "LIVRO ELETRÔNICO",
+                       "**Justificativa da Bibliografia**\n\nCobre a unidade 1."):
+            self.assertIn(trecho, texto)
+        self.assertEqual(B.rotulo(self.livro, "Sim (ISBN)"), "CONSTA NO ACERVO")
 
     def test_acervo(self):
         with tempfile.TemporaryDirectory() as d:

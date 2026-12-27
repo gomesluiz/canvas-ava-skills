@@ -77,12 +77,13 @@
       "data": "2027-03-10",
       "dia": "qua",
       "horas": 2.0,
-      "tipo": "Aula",
-      "unidade": "U2",
-      "avaliacao": "",
-      "conteudo": "Superfície de ataque de uma aplicação web",
+      "tipo": "Avaliação",
+      "unidade": "U1",
+      "avaliacao": "A1",
+      "conteudo": "Prova 1 (P1)",
       "objetivos": [
-        "OE2"
+        "OE1",
+        "OE4"
       ]
     },
     {
@@ -93,7 +94,7 @@
       "tipo": "Aula",
       "unidade": "U2",
       "avaliacao": "",
-      "conteudo": "Superfície de ataque de uma aplicação web (aprofundamento e prática)",
+      "conteudo": "Superfície de ataque de uma aplicação web",
       "objetivos": [
         "OE2"
       ]
@@ -106,7 +107,7 @@
       "tipo": "Aula",
       "unidade": "U2",
       "avaliacao": "",
-      "conteudo": "Injeção de SQL e de comandos",
+      "conteudo": "Superfície de ataque de uma aplicação web (aprofundamento e prática)",
       "objetivos": [
         "OE2"
       ]
@@ -119,7 +120,7 @@
       "tipo": "Aula",
       "unidade": "U2",
       "avaliacao": "",
-      "conteudo": "Cross-site scripting (XSS)",
+      "conteudo": "Injeção de SQL e de comandos",
       "objetivos": [
         "OE2"
       ]
@@ -132,7 +133,7 @@
       "tipo": "Aula",
       "unidade": "U2",
       "avaliacao": "",
-      "conteudo": "Falhas de controle de acesso",
+      "conteudo": "Cross-site scripting (XSS)",
       "objetivos": [
         "OE2"
       ]
@@ -145,7 +146,7 @@
       "tipo": "Aula",
       "unidade": "U2",
       "avaliacao": "",
-      "conteudo": "Análise estática e dinâmica",
+      "conteudo": "Falhas de controle de acesso",
       "objetivos": [
         "OE2"
       ]
@@ -158,7 +159,7 @@
       "tipo": "Aula",
       "unidade": "U2",
       "avaliacao": "",
-      "conteudo": "Relatório de vulnerabilidades",
+      "conteudo": "Falhas de controle de acesso (aprofundamento e prática)",
       "objetivos": [
         "OE2"
       ]
@@ -168,12 +169,11 @@
       "data": "2027-04-05",
       "dia": "seg",
       "horas": 2.0,
-      "tipo": "Revisão",
-      "unidade": "U1, U2",
-      "avaliacao": "A1",
-      "conteudo": "Revisão para Prova 1",
+      "tipo": "Aula",
+      "unidade": "U2",
+      "avaliacao": "",
+      "conteudo": "Análise estática e dinâmica",
       "objetivos": [
-        "OE1",
         "OE2"
       ]
     },
@@ -182,12 +182,11 @@
       "data": "2027-04-07",
       "dia": "qua",
       "horas": 2.0,
-      "tipo": "Avaliação",
-      "unidade": "U1, U2",
-      "avaliacao": "A1",
-      "conteudo": "Prova 1",
+      "tipo": "Aula",
+      "unidade": "U2",
+      "avaliacao": "",
+      "conteudo": "Relatório de vulnerabilidades",
       "objetivos": [
-        "OE1",
         "OE2"
       ]
     },
@@ -196,12 +195,12 @@
       "data": "2027-04-12",
       "dia": "seg",
       "horas": 2.0,
-      "tipo": "Aula",
-      "unidade": "U3",
-      "avaliacao": "",
-      "conteudo": "Senhas, sessões e autenticação multifator",
+      "tipo": "Avaliação",
+      "unidade": "U2",
+      "avaliacao": "A2",
+      "conteudo": "Prova 2 (P2)",
       "objetivos": [
-        "OE3"
+        "OE2"
       ]
     },
     {
@@ -212,7 +211,7 @@
       "tipo": "Aula",
       "unidade": "U3",
       "avaliacao": "",
-      "conteudo": "Senhas, sessões e autenticação multifator (aprofundamento e prática)",
+      "conteudo": "Senhas, sessões e autenticação multifator",
       "objetivos": [
         "OE3"
       ]
@@ -225,7 +224,7 @@
       "tipo": "Aula",
       "unidade": "U3",
       "avaliacao": "",
-      "conteudo": "Tokens e OAuth 2.0",
+      "conteudo": "Senhas, sessões e autenticação multifator (aprofundamento e prática)",
       "objetivos": [
         "OE3"
       ]
@@ -238,7 +237,7 @@
       "tipo": "Aula",
       "unidade": "U3",
       "avaliacao": "",
-      "conteudo": "Modelos de autorização",
+      "conteudo": "Tokens e OAuth 2.0",
       "objetivos": [
         "OE3"
       ]
@@ -251,7 +250,7 @@
       "tipo": "Aula",
       "unidade": "U3",
       "avaliacao": "",
-      "conteudo": "Modelos de autorização (aprofundamento e prática)",
+      "conteudo": "Modelos de autorização",
       "objetivos": [
         "OE3"
       ]
@@ -264,7 +263,7 @@
       "tipo": "Aula",
       "unidade": "U3",
       "avaliacao": "",
-      "conteudo": "Criptografia simétrica e assimétrica",
+      "conteudo": "Modelos de autorização (aprofundamento e prática)",
       "objetivos": [
         "OE3"
       ]
@@ -277,7 +276,7 @@
       "tipo": "Aula",
       "unidade": "U3",
       "avaliacao": "",
-      "conteudo": "Hash, TLS e certificados",
+      "conteudo": "Criptografia simétrica e assimétrica",
       "objetivos": [
         "OE3"
       ]
@@ -288,12 +287,11 @@
       "dia": "seg",
       "horas": 2.0,
       "tipo": "Aula",
-      "unidade": "U4",
+      "unidade": "U3",
       "avaliacao": "",
-      "conteudo": "Requisitos e revisão de código seguros",
+      "conteudo": "Hash, TLS e certificados",
       "objetivos": [
-        "OE4",
-        "OE5"
+        "OE3"
       ]
     },
     {
@@ -304,7 +302,7 @@
       "tipo": "Aula",
       "unidade": "U4",
       "avaliacao": "",
-      "conteudo": "Requisitos e revisão de código seguros (aprofundamento e prática)",
+      "conteudo": "Requisitos e revisão de código seguros",
       "objetivos": [
         "OE4",
         "OE5"
@@ -318,7 +316,7 @@
       "tipo": "Aula",
       "unidade": "U4",
       "avaliacao": "",
-      "conteudo": "Segurança no pipeline de entrega",
+      "conteudo": "Requisitos e revisão de código seguros (aprofundamento e prática)",
       "objetivos": [
         "OE4",
         "OE5"
@@ -332,7 +330,7 @@
       "tipo": "Aula",
       "unidade": "U4",
       "avaliacao": "",
-      "conteudo": "Detecção e contenção de incidentes",
+      "conteudo": "Segurança no pipeline de entrega",
       "objetivos": [
         "OE4",
         "OE5"
@@ -346,7 +344,7 @@
       "tipo": "Aula",
       "unidade": "U4",
       "avaliacao": "",
-      "conteudo": "Detecção e contenção de incidentes (aprofundamento e prática)",
+      "conteudo": "Detecção e contenção de incidentes",
       "objetivos": [
         "OE4",
         "OE5"
@@ -360,7 +358,7 @@
       "tipo": "Aula",
       "unidade": "U4",
       "avaliacao": "",
-      "conteudo": "Simulação de resposta a incidentes",
+      "conteudo": "Detecção e contenção de incidentes (aprofundamento e prática)",
       "objetivos": [
         "OE4",
         "OE5"
@@ -371,12 +369,12 @@
       "data": "2027-05-31",
       "dia": "seg",
       "horas": 2.0,
-      "tipo": "Revisão",
-      "unidade": "U3, U4",
-      "avaliacao": "A3",
-      "conteudo": "Revisão para Prova 2",
+      "tipo": "Aula",
+      "unidade": "U4",
+      "avaliacao": "",
+      "conteudo": "Simulação de resposta a incidentes",
       "objetivos": [
-        "OE3",
+        "OE4",
         "OE5"
       ]
     },
@@ -388,7 +386,7 @@
       "tipo": "Avaliação",
       "unidade": "U3, U4",
       "avaliacao": "A3",
-      "conteudo": "Prova 2",
+      "conteudo": "Prova 3 (P3)",
       "objetivos": [
         "OE3",
         "OE5"
@@ -402,15 +400,20 @@
       "tipo": "Reserva",
       "unidade": "",
       "avaliacao": "",
-      "conteudo": "Reserva: reposição, segunda chamada ou encerramento",
+      "conteudo": "Reserva: reposição, segunda chamada ou reavaliação",
       "objetivos": []
     }
   ],
   "prazos": [
     {
-      "avaliacao": "A2",
-      "titulo": "Projeto integrador",
-      "prazo": "2027-05-26"
+      "avaliacao": "A4",
+      "titulo": "Projeto integrador e tarefas",
+      "prazo": "2027-05-31"
+    },
+    {
+      "avaliacao": "A5",
+      "titulo": "Avaliação de Desempenho Acadêmico",
+      "prazo": "2027-05-10"
     }
   ],
   "sem_aula": [

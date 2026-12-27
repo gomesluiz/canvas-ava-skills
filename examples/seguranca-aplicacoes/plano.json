@@ -7,7 +7,11 @@
     "nivel": "graduacao",
     "modalidade": "presencial",
     "carga_horaria": 60,
-    "periodo": "2027/1"
+    "periodo": "2027/1",
+    "periodo_curso": "[PREENCHER]",
+    "turno": "[PREENCHER]",
+    "curriculo": "[PREENCHER]",
+    "extensionista": false
   },
   "ementa": "Fundamentos de segurança da informação. Vulnerabilidades em aplicações web. Autenticação e autorização. Criptografia aplicada. Modelagem de ameaças. Ciclo de desenvolvimento seguro. Testes de segurança. Resposta a incidentes.",
   "objetivo_geral": "projetar e verificar aplicações que resistam às ameaças mais comuns",
@@ -25,8 +29,10 @@
     {"id": "U4", "titulo": "Operar com segurança", "topicos": ["Requisitos e revisão de código seguros", "Segurança no pipeline de entrega", "Detecção e contenção de incidentes", "Simulação de resposta a incidentes"], "objetivos": ["OE4", "OE5"], "carga_horaria": 14, "estrategias": ["Aprendizagem baseada em projetos", "Simulação"], "produto": "Projeto integrador e registro da simulação"}
   ],
   "avaliacoes": [
-    {"id": "A1", "titulo": "Prova 1", "instrumento": "Prova com questões objetivas e dissertativas", "peso": 30, "em_aula": true, "objetivos": ["OE1", "OE2"], "unidades": ["U1", "U2"]},
-    {"id": "A2", "titulo": "Projeto integrador", "instrumento": "Projeto em grupo com rubrica", "peso": 40, "em_aula": false, "objetivos": ["OE3", "OE4"], "unidades": ["U3", "U4"]},
-    {"id": "A3", "titulo": "Prova 2", "instrumento": "Estudo de caso dissertativo", "peso": 30, "em_aula": true, "objetivos": ["OE3", "OE5"], "unidades": ["U3", "U4"]}
+    {"id": "A1", "titulo": "Prova 1 (P1)", "categoria": "AT", "instrumento": "Prova objetiva e dissertativa", "peso": 20, "em_aula": true, "objetivos": ["OE1", "OE4"], "unidades": ["U1"]},
+    {"id": "A2", "titulo": "Prova 2 (P2)", "categoria": "AT", "instrumento": "Prova objetiva e dissertativa", "peso": 20, "em_aula": true, "objetivos": ["OE2"], "unidades": ["U2"]},
+    {"id": "A3", "titulo": "Prova 3 (P3)", "categoria": "AT", "instrumento": "Estudo de caso dissertativo", "peso": 30, "em_aula": true, "objetivos": ["OE3", "OE5"], "unidades": ["U3", "U4"]},
+    {"id": "A4", "titulo": "Projeto integrador e tarefas", "categoria": "AP", "instrumento": "Projeto em grupo com rubrica", "peso": 20, "em_aula": false, "objetivos": ["OE3", "OE4"], "unidades": ["U3", "U4"]},
+    {"id": "A5", "titulo": "Avaliação de Desempenho Acadêmico", "categoria": "ADA", "instrumento": "Avaliação institucional", "peso": 10, "em_aula": false, "objetivos": ["OE1", "OE2", "OE3"], "unidades": ["U1", "U2", "U3"]}
   ]
 }

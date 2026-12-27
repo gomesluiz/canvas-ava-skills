@@ -1,96 +1,82 @@
-# Plano de Ensino: Segurança de Aplicações
+# Plano de Ensino (1º semestre de 2027)
 
-> Exemplo fictício, gerado com o modelo padrão da suíte.
+> Exemplo fictício, preenchido com o modelo padrão da suíte.
 
-## 1. Identificação
+Curso: **Engenharia de Software**\
+Unidade Curricular: **[PREENCHER] - Segurança de Aplicações**\
+Período / Eixo / Ciclo: **[PREENCHER]**\
+Turno: **[PREENCHER]**\
+Currículo: **[PREENCHER]**\
+Unidade Curricular Extensionista: **Não**\
 
-| Campo | Informação |
-|---|---|
-| Curso | Engenharia de Software |
-| Código | [PREENCHER] |
-| Nível | Graduação |
-| Modalidade | Presencial |
-| Carga horária | 60 h |
-| Período | 2027/1 |
-| Docente | [PREENCHER] |
-| Pré-requisitos | [PREENCHER] |
+## Carga Horária
 
-## 2. Ementa
+| Tipo de Aula | Total | CH Grade | CH Externa | CH UDA | Modalidade |
+|---|---|---|---|---|---|
+| TEÓRICA | 60 h/a | 60 h/a | - | - | Presencial |
+| | 50 h | 50 h | - | - | |
+
+## Ementa
 
 Fundamentos de segurança da informação. Vulnerabilidades em aplicações web. Autenticação e autorização. Criptografia aplicada. Modelagem de ameaças. Ciclo de desenvolvimento seguro. Testes de segurança. Resposta a incidentes.
 
-## 3. Objetivos de aprendizagem
+## Objetivos
 
-**Objetivo geral.** Ao concluir a disciplina, você será capaz de projetar e verificar aplicações que resistam às ameaças mais comuns.
+O objetivo geral da disciplina Segurança de Aplicações é capacitar o aluno para projetar e verificar aplicações que resistam às ameaças mais comuns.
 
-| ID | Ao final, você será capaz de | Nível de Bloom |
-|---|---|---|
-| OE1 | explicar como confidencialidade, integridade e disponibilidade orientam decisões de projeto | Entender |
-| OE2 | examinar uma aplicação web em busca de vulnerabilidades comuns | Analisar |
-| OE3 | implementar autenticação, autorização e proteção de dados em uma API | Aplicar |
-| OE4 | projetar controles de segurança com base em um modelo de ameaças | Criar |
-| OE5 | justificar decisões de resposta diante de um incidente simulado | Avaliar |
+Objetivos específicos da disciplina:
 
-## 4. Unidades de ensino
+1. Explicar como confidencialidade, integridade e disponibilidade orientam decisões de projeto;
+2. Examinar uma aplicação web em busca de vulnerabilidades comuns;
+3. Implementar autenticação, autorização e proteção de dados em uma API;
+4. Projetar controles de segurança com base em um modelo de ameaças;
+5. Justificar decisões de resposta diante de um incidente simulado.
 
-### Unidade 1: Raciocinar sobre riscos (12 h)
+## Métodos Didáticos
 
-- **Tópicos:** Confidencialidade, integridade e disponibilidade; Ativos, ameaças e riscos; Diagramas de fluxo de dados; Modelagem de ameaças com STRIDE
-- **Objetivos:** OE1, OE4
-- **Como vamos trabalhar:** Instrução por pares
-- **O que você produz:** Modelo de ameaças de um sistema simples
+A disciplina Segurança de Aplicações adotará uma abordagem metodológica diversificada, visando à integração entre os fundamentos teóricos e a prática profissional. As estratégias de ensino-aprendizagem incluem:
 
-### Unidade 2: Encontrar vulnerabilidades (18 h)
+- Instrução por pares: discussão em duplas para comparar decisões de projeto e priorizar riscos;
+- Laboratório guiado: análise e correção de falhas em aplicações feitas para ensino, sempre em ambiente isolado e autorizado;
+- Aprendizagem baseada em projetos: construção, em grupo, de uma aplicação com modelagem de ameaças e controles de segurança;
+- Simulação: exercício de resposta a um incidente fictício, com registro das decisões.
 
-- **Tópicos:** Superfície de ataque de uma aplicação web; Injeção de SQL e de comandos; Cross-site scripting (XSS); Falhas de controle de acesso; Análise estática e dinâmica; Relatório de vulnerabilidades
-- **Objetivos:** OE2
-- **Como vamos trabalhar:** Laboratório guiado
-- **O que você produz:** Relatório de análise em ambiente isolado
+## Unidades de Ensino
 
-### Unidade 3: Construir defesas (16 h)
+1. Raciocinar sobre riscos;
+2. Encontrar vulnerabilidades;
+3. Construir defesas;
+4. Operar com segurança.
 
-- **Tópicos:** Senhas, sessões e autenticação multifator; Tokens e OAuth 2.0; Modelos de autorização; Criptografia simétrica e assimétrica; Hash, TLS e certificados
-- **Objetivos:** OE3
-- **Como vamos trabalhar:** Laboratório guiado
-- **O que você produz:** API com controles de acesso
+## Processo de Avaliação
 
-### Unidade 4: Operar com segurança (14 h)
+A avaliação da disciplina compreenderá provas teóricas e trabalhos práticos sobre todo o conteúdo semestral. A pontuação total (100 pontos) será distribuída da seguinte forma:
 
-- **Tópicos:** Requisitos e revisão de código seguros; Segurança no pipeline de entrega; Detecção e contenção de incidentes; Simulação de resposta a incidentes
-- **Objetivos:** OE4, OE5
-- **Como vamos trabalhar:** Aprendizagem baseada em projetos, Simulação
-- **O que você produz:** Projeto integrador e registro da simulação
+- Avaliações Teóricas (AT): 70 pontos, divididos em três provas (P1: 20 pontos; P2: 20 pontos; P3: 30 pontos).
+- Avaliações Práticas (AP): 20 pontos, compostos por projeto e tarefas práticas.
+- Avaliação de Desempenho Acadêmico (ADA): 10 pontos.
 
-## 5. Metodologia
+Para a aprovação, o aluno deverá cumprir ambos os requisitos:
 
-Antes do encontro, você lê ou assiste ao material indicado no Canvas. Em aula, resolvemos problemas e fazemos laboratórios. Depois, você registra o produto da unidade. As práticas ofensivas acontecem somente em ambiente isolado e autorizado.
+- Obter Nota Final igual ou superior a 60 pontos (soma de AT, AP e ADA);
+- Ter frequência mínima de 75% nas aulas presenciais.
 
-## 6. Avaliação
+O aluno que não alcançar a pontuação mínima para ser aprovado terá a oportunidade de realizar uma Reavaliação (RE). Esta prova, que vale 100 pontos, abordará todo o conteúdo da disciplina e será aplicada aos alunos que, ao longo do semestre, tiverem acumulado um total de pontos (AT+AP+ADA) igual ou superior a 30 e inferior a 60. Nesses casos, a Nota Final será calculada como a média aritmética entre o total de pontos acumulado e a pontuação obtida na Reavaliação (RE).
 
-| ID | Avaliação | Instrumento | Unidades | Em aula? | Peso |
-|---|---|---|---|---|---|
-| A1 | Prova 1 | Prova com questões objetivas e dissertativas | U1, U2 | Sim | 30% |
-| A2 | Projeto integrador | Projeto em grupo com rubrica | U3, U4 | Não | 40% |
-| A3 | Prova 2 | Estudo de caso dissertativo | U3, U4 | Sim | 30% |
+## Observações
 
-**Devolutiva:** comentários por critério no Canvas em até 10 dias [SUPOSIÇÃO].
+Complementação de carga horária: caso o período letivo não seja suficiente para integralizar a carga horária da disciplina, os alunos participarão de atividades visando à complementação da respectiva carga horária.
 
-**Segunda chamada e recuperação:** [PREENCHER]
-
-## 7. Matriz de alinhamento
-
-| Objetivo | Unidades | Estratégias | Avaliações |
-|---|---|---|---|
-| OE1 | U1 | Instrução por pares | A1 |
-| OE2 | U2 | Laboratório guiado | A1 |
-| OE3 | U3 | Laboratório guiado | A2, A3 |
-| OE4 | U1, U4 | Instrução por pares, Aprendizagem baseada em projetos, Simulação | A2 |
-| OE5 | U4 | Aprendizagem baseada em projetos, Simulação | A3 |
-
-## 8. Cronograma
-
-Veja [cronograma.md](cronograma.md).
-
-## 9. Bibliografia
+## Bibliografia Básica
 
 [PENDENTE: gerar com canvas-ava-bibliografia]
+
+## Bibliografia Complementar
+
+[PENDENTE: gerar com canvas-ava-bibliografia]
+
+---
+
+Ano/Semestre: **2027/1**\
+Situação: **Rascunho**\
+Coordenador(a) do Curso: **[PREENCHER]**

@@ -1,84 +1,88 @@
-# Plano de Ensino: {{disciplina}}
+<!--
+MODELO DE PLANO DE ENSINO. Altere como quiser:
+- {{campo}} é preenchido pela IA em cada disciplina;
+- texto comum é copiado como está;
+- comentários como este são orientações para a IA e não aparecem no plano;
+- seções podem ser renomeadas, removidas, criadas ou trocadas de ordem.
+-->
 
-<!-- Modelo recomendado. Seções marcadas como OPCIONAL podem ser removidas. -->
+# Plano de Ensino ({{semestre}}º semestre de {{ano}})
 
-## 1. Identificação
+Curso: **{{curso}}**\
+Unidade Curricular: **{{codigo}} - {{disciplina}}**\
+Período / Eixo / Ciclo: **{{periodo_do_curso}}**\
+Turno: **{{turno}}**\
+Currículo: **{{curriculo}}**\
+Unidade Curricular Extensionista: **{{sim_ou_nao}}**\
 
-| Campo | Informação |
-|---|---|
-| Curso | {{curso}} |
-| Código | {{codigo}} |
-| Nível | {{nivel}} |
-| Modalidade | {{modalidade}} |
-| Carga horária | {{carga_horaria}} h |
-| Período | {{periodo}} |
-| Docente | {{docente}} |
-| Pré-requisitos | {{pre_requisitos}} |
+## Carga Horária
 
-## 2. Ementa
+<!-- h = h/a × 50 ÷ 60. Troque o 50 se a hora-aula da instituição tiver outra duração. -->
+
+| Tipo de Aula | Total | CH Grade | CH Externa | CH UDA | Modalidade |
+|---|---|---|---|---|---|
+| {{tipo_de_aula}} | {{total}} h/a | {{grade}} h/a | {{externa}} | {{uda}} | {{modalidade}} |
+| | {{total_em_horas}} h | {{grade_em_horas}} h | {{externa}} | {{uda}} | |
+
+## Ementa
 
 {{ementa}}
 
-## 3. Objetivos de aprendizagem
+<!-- Copie a ementa oficial sem alterar. -->
 
-**Objetivo geral.** Ao concluir a disciplina, você será capaz de {{objetivo_geral}}.
+## Objetivos
 
-| ID | Ao final, você será capaz de | Nível de Bloom |
-|---|---|---|
-| OE1 | {{objetivo}} | {{nivel_bloom}} |
+O objetivo geral da disciplina {{disciplina}} é capacitar o aluno para {{objetivo_geral}}.
 
-## 4. Unidades de ensino
+Objetivos específicos da disciplina:
 
-### Unidade 1: {{titulo}} ({{horas}} h)
+1. {{objetivo_especifico}};
 
-- **Tópicos:** {{topicos}}
-- **Objetivos:** {{objetivos}}
-- **Como vamos trabalhar:** {{estrategias}}
-- **O que você produz:** {{produto}}
+<!-- De 4 a 6 objetivos. Se o docente informar as Diretrizes Curriculares, use o texto oficial e escreva "Objetivos específicos da disciplina, conforme {{norma}}:". -->
 
-## 5. Metodologia
+## Métodos Didáticos
 
-{{metodologia: antes, durante e depois do encontro; uso do Canvas}}
+A disciplina {{disciplina}} adotará uma abordagem metodológica diversificada, visando à integração entre os fundamentos teóricos e a prática profissional. As estratégias de ensino-aprendizagem incluem:
 
-## 6. Avaliação
+- {{estrategia}}: {{como_sera_usada_nesta_disciplina}};
 
-| ID | Avaliação | Instrumento | Unidades | Em aula? | Peso |
-|---|---|---|---|---|---|
-| A1 | {{titulo}} | {{instrumento}} | {{unidades}} | {{sim_nao}} | {{peso}}% |
+<!-- De 3 a 5 estratégias, com exemplos desta disciplina. -->
 
-**Devolutiva:** {{como_e_quando}}
+## Unidades de Ensino
 
-**Segunda chamada e recuperação:** {{regra_ou_PREENCHER}}
+1. {{titulo_da_unidade}};
 
-## 7. Matriz de alinhamento
+## Processo de Avaliação
 
-| Objetivo | Unidades | Estratégias | Avaliações |
-|---|---|---|---|
-| OE1 | {{unidades}} | {{estrategias}} | {{avaliacoes}} |
+<!-- Regras de pontuação e aprovação: confira com as normas da sua instituição. -->
 
-## 8. Cronograma
+A avaliação da disciplina compreenderá provas teóricas e trabalhos práticos sobre todo o conteúdo semestral. A pontuação total (100 pontos) será distribuída da seguinte forma:
 
-[PENDENTE: gerar com canvas-ava-cronograma]
+- Avaliações Teóricas (AT): 70 pontos, divididos em três provas (P1: 20 pontos; P2: 20 pontos; P3: 30 pontos).
+- Avaliações Práticas (AP): 20 pontos, compostos por projeto e tarefas práticas.
+- Avaliação de Desempenho Acadêmico (ADA): 10 pontos.
 
-## 9. Bibliografia
+Para a aprovação, o aluno deverá cumprir ambos os requisitos:
+
+- Obter Nota Final igual ou superior a 60 pontos (soma de AT, AP e ADA);
+- Ter frequência mínima de 75% nas aulas presenciais.
+
+O aluno que não alcançar a pontuação mínima para ser aprovado terá a oportunidade de realizar uma Reavaliação (RE). Esta prova, que vale 100 pontos, abordará todo o conteúdo da disciplina e será aplicada aos alunos que, ao longo do semestre, tiverem acumulado um total de pontos (AT+AP+ADA) igual ou superior a 30 e inferior a 60. Nesses casos, a Nota Final será calculada como a média aritmética entre o total de pontos acumulado e a pontuação obtida na Reavaliação (RE).
+
+## Observações
+
+Complementação de carga horária: caso o período letivo não seja suficiente para integralizar a carga horária da disciplina, os alunos participarão de atividades visando à complementação da respectiva carga horária.
+
+## Bibliografia Básica
 
 [PENDENTE: gerar com canvas-ava-bibliografia]
 
-### Básica
-### Complementar
+## Bibliografia Complementar
 
-## 10. Uso de inteligência artificial (OPCIONAL)
+[PENDENTE: gerar com canvas-ava-bibliografia]
 
-| Situação | Regra |
-|---|---|
-| Permitido | {{exemplos}} |
-| Permitido com declaração de uso | {{exemplos}} |
-| Não permitido | {{exemplos}} |
+---
 
-## 11. Acessibilidade e apoio (OPCIONAL)
-
-Se você precisa de alguma adaptação, fale comigo logo no início do período, pelo canal {{canal}}.
-
-## 12. Combinados (OPCIONAL)
-
-{{atrasos, integridade acadêmica, comunicação e prazo de resposta}}
+Ano/Semestre: **{{ano}}/{{semestre}}**\
+Situação: **Rascunho**\
+Coordenador(a) do Curso: **{{coordenacao}}**
