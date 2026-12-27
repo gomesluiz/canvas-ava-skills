@@ -1,4 +1,4 @@
-# canvas-skills
+# canvas-ava-skills
 
 Agent Skills em português para planejar disciplinas e produzir conteúdo para o Canvas LMS. [English version](README.en.md)
 

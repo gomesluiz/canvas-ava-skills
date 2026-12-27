@@ -50,7 +50,7 @@ def isbn13(isbn):
 
 def buscar_json(url):
     """Devolve o JSON, ou None se o registro não existe. Outras falhas viram OSError."""
-    req = urllib.request.Request(url, headers={"User-Agent": "canvas-skills/1.0"})
+    req = urllib.request.Request(url, headers={"User-Agent": "canvas-ava-skills/1.0"})
     try:
         with urllib.request.urlopen(req, timeout=15) as r:
             return json.load(r)
