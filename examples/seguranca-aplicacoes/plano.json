@@ -1,0 +1,32 @@
+{
+  "versao_formato": "1.0",
+  "disciplina": {
+    "nome": "Segurança de Aplicações",
+    "codigo": "[PREENCHER]",
+    "curso": "Engenharia de Software",
+    "nivel": "graduacao",
+    "modalidade": "presencial",
+    "carga_horaria": 60,
+    "periodo": "2027/1"
+  },
+  "ementa": "Fundamentos de segurança da informação. Vulnerabilidades em aplicações web. Autenticação e autorização. Criptografia aplicada. Modelagem de ameaças. Ciclo de desenvolvimento seguro. Testes de segurança. Resposta a incidentes.",
+  "objetivo_geral": "projetar e verificar aplicações que resistam às ameaças mais comuns",
+  "objetivos_especificos": [
+    {"id": "OE1", "texto": "Explicar como confidencialidade, integridade e disponibilidade orientam decisões de projeto", "bloom": "entender"},
+    {"id": "OE2", "texto": "Examinar uma aplicação web em busca de vulnerabilidades comuns", "bloom": "analisar"},
+    {"id": "OE3", "texto": "Implementar autenticação, autorização e proteção de dados em uma API", "bloom": "aplicar"},
+    {"id": "OE4", "texto": "Projetar controles de segurança com base em um modelo de ameaças", "bloom": "criar"},
+    {"id": "OE5", "texto": "Justificar decisões de resposta diante de um incidente simulado", "bloom": "avaliar"}
+  ],
+  "unidades": [
+    {"id": "U1", "titulo": "Raciocinar sobre riscos", "topicos": ["Confidencialidade, integridade e disponibilidade", "Ativos, ameaças e riscos", "Diagramas de fluxo de dados", "Modelagem de ameaças com STRIDE"], "objetivos": ["OE1", "OE4"], "carga_horaria": 12, "estrategias": ["Instrução por pares"], "produto": "Modelo de ameaças de um sistema simples"},
+    {"id": "U2", "titulo": "Encontrar vulnerabilidades", "topicos": ["Superfície de ataque de uma aplicação web", "Injeção de SQL e de comandos", "Cross-site scripting (XSS)", "Falhas de controle de acesso", "Análise estática e dinâmica", "Relatório de vulnerabilidades"], "objetivos": ["OE2"], "carga_horaria": 18, "estrategias": ["Laboratório guiado"], "produto": "Relatório de análise em ambiente isolado"},
+    {"id": "U3", "titulo": "Construir defesas", "topicos": ["Senhas, sessões e autenticação multifator", "Tokens e OAuth 2.0", "Modelos de autorização", "Criptografia simétrica e assimétrica", "Hash, TLS e certificados"], "objetivos": ["OE3"], "carga_horaria": 16, "estrategias": ["Laboratório guiado"], "produto": "API com controles de acesso"},
+    {"id": "U4", "titulo": "Operar com segurança", "topicos": ["Requisitos e revisão de código seguros", "Segurança no pipeline de entrega", "Detecção e contenção de incidentes", "Simulação de resposta a incidentes"], "objetivos": ["OE4", "OE5"], "carga_horaria": 14, "estrategias": ["Aprendizagem baseada em projetos", "Simulação"], "produto": "Projeto integrador e registro da simulação"}
+  ],
+  "avaliacoes": [
+    {"id": "A1", "titulo": "Prova 1", "instrumento": "Prova com questões objetivas e dissertativas", "peso": 30, "em_aula": true, "objetivos": ["OE1", "OE2"], "unidades": ["U1", "U2"]},
+    {"id": "A2", "titulo": "Projeto integrador", "instrumento": "Projeto em grupo com rubrica", "peso": 40, "em_aula": false, "objetivos": ["OE3", "OE4"], "unidades": ["U3", "U4"]},
+    {"id": "A3", "titulo": "Prova 2", "instrumento": "Estudo de caso dissertativo", "peso": 30, "em_aula": true, "objetivos": ["OE3", "OE5"], "unidades": ["U3", "U4"]}
+  ]
+}

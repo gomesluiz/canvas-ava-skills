@@ -1,0 +1,422 @@
+{
+  "versao_formato": "1.0",
+  "disciplina": "Segurança de Aplicações",
+  "encontros": [
+    {
+      "encontro": 1,
+      "data": "2027-02-22",
+      "dia": "seg",
+      "horas": 2.0,
+      "tipo": "Aula",
+      "unidade": "U1",
+      "avaliacao": "",
+      "conteudo": "Confidencialidade, integridade e disponibilidade",
+      "objetivos": [
+        "OE1",
+        "OE4"
+      ]
+    },
+    {
+      "encontro": 2,
+      "data": "2027-02-24",
+      "dia": "qua",
+      "horas": 2.0,
+      "tipo": "Aula",
+      "unidade": "U1",
+      "avaliacao": "",
+      "conteudo": "Confidencialidade, integridade e disponibilidade (aprofundamento e prática)",
+      "objetivos": [
+        "OE1",
+        "OE4"
+      ]
+    },
+    {
+      "encontro": 3,
+      "data": "2027-03-01",
+      "dia": "seg",
+      "horas": 2.0,
+      "tipo": "Aula",
+      "unidade": "U1",
+      "avaliacao": "",
+      "conteudo": "Ativos, ameaças e riscos",
+      "objetivos": [
+        "OE1",
+        "OE4"
+      ]
+    },
+    {
+      "encontro": 4,
+      "data": "2027-03-03",
+      "dia": "qua",
+      "horas": 2.0,
+      "tipo": "Aula",
+      "unidade": "U1",
+      "avaliacao": "",
+      "conteudo": "Diagramas de fluxo de dados",
+      "objetivos": [
+        "OE1",
+        "OE4"
+      ]
+    },
+    {
+      "encontro": 5,
+      "data": "2027-03-08",
+      "dia": "seg",
+      "horas": 2.0,
+      "tipo": "Aula",
+      "unidade": "U1",
+      "avaliacao": "",
+      "conteudo": "Modelagem de ameaças com STRIDE",
+      "objetivos": [
+        "OE1",
+        "OE4"
+      ]
+    },
+    {
+      "encontro": 6,
+      "data": "2027-03-10",
+      "dia": "qua",
+      "horas": 2.0,
+      "tipo": "Aula",
+      "unidade": "U2",
+      "avaliacao": "",
+      "conteudo": "Superfície de ataque de uma aplicação web",
+      "objetivos": [
+        "OE2"
+      ]
+    },
+    {
+      "encontro": 7,
+      "data": "2027-03-15",
+      "dia": "seg",
+      "horas": 2.0,
+      "tipo": "Aula",
+      "unidade": "U2",
+      "avaliacao": "",
+      "conteudo": "Superfície de ataque de uma aplicação web (aprofundamento e prática)",
+      "objetivos": [
+        "OE2"
+      ]
+    },
+    {
+      "encontro": 8,
+      "data": "2027-03-17",
+      "dia": "qua",
+      "horas": 2.0,
+      "tipo": "Aula",
+      "unidade": "U2",
+      "avaliacao": "",
+      "conteudo": "Injeção de SQL e de comandos",
+      "objetivos": [
+        "OE2"
+      ]
+    },
+    {
+      "encontro": 9,
+      "data": "2027-03-22",
+      "dia": "seg",
+      "horas": 2.0,
+      "tipo": "Aula",
+      "unidade": "U2",
+      "avaliacao": "",
+      "conteudo": "Cross-site scripting (XSS)",
+      "objetivos": [
+        "OE2"
+      ]
+    },
+    {
+      "encontro": 10,
+      "data": "2027-03-24",
+      "dia": "qua",
+      "horas": 2.0,
+      "tipo": "Aula",
+      "unidade": "U2",
+      "avaliacao": "",
+      "conteudo": "Falhas de controle de acesso",
+      "objetivos": [
+        "OE2"
+      ]
+    },
+    {
+      "encontro": 11,
+      "data": "2027-03-29",
+      "dia": "seg",
+      "horas": 2.0,
+      "tipo": "Aula",
+      "unidade": "U2",
+      "avaliacao": "",
+      "conteudo": "Análise estática e dinâmica",
+      "objetivos": [
+        "OE2"
+      ]
+    },
+    {
+      "encontro": 12,
+      "data": "2027-03-31",
+      "dia": "qua",
+      "horas": 2.0,
+      "tipo": "Aula",
+      "unidade": "U2",
+      "avaliacao": "",
+      "conteudo": "Relatório de vulnerabilidades",
+      "objetivos": [
+        "OE2"
+      ]
+    },
+    {
+      "encontro": 13,
+      "data": "2027-04-05",
+      "dia": "seg",
+      "horas": 2.0,
+      "tipo": "Revisão",
+      "unidade": "U1, U2",
+      "avaliacao": "A1",
+      "conteudo": "Revisão para Prova 1",
+      "objetivos": [
+        "OE1",
+        "OE2"
+      ]
+    },
+    {
+      "encontro": 14,
+      "data": "2027-04-07",
+      "dia": "qua",
+      "horas": 2.0,
+      "tipo": "Avaliação",
+      "unidade": "U1, U2",
+      "avaliacao": "A1",
+      "conteudo": "Prova 1",
+      "objetivos": [
+        "OE1",
+        "OE2"
+      ]
+    },
+    {
+      "encontro": 15,
+      "data": "2027-04-12",
+      "dia": "seg",
+      "horas": 2.0,
+      "tipo": "Aula",
+      "unidade": "U3",
+      "avaliacao": "",
+      "conteudo": "Senhas, sessões e autenticação multifator",
+      "objetivos": [
+        "OE3"
+      ]
+    },
+    {
+      "encontro": 16,
+      "data": "2027-04-14",
+      "dia": "qua",
+      "horas": 2.0,
+      "tipo": "Aula",
+      "unidade": "U3",
+      "avaliacao": "",
+      "conteudo": "Senhas, sessões e autenticação multifator (aprofundamento e prática)",
+      "objetivos": [
+        "OE3"
+      ]
+    },
+    {
+      "encontro": 17,
+      "data": "2027-04-19",
+      "dia": "seg",
+      "horas": 2.0,
+      "tipo": "Aula",
+      "unidade": "U3",
+      "avaliacao": "",
+      "conteudo": "Tokens e OAuth 2.0",
+      "objetivos": [
+        "OE3"
+      ]
+    },
+    {
+      "encontro": 18,
+      "data": "2027-04-26",
+      "dia": "seg",
+      "horas": 2.0,
+      "tipo": "Aula",
+      "unidade": "U3",
+      "avaliacao": "",
+      "conteudo": "Modelos de autorização",
+      "objetivos": [
+        "OE3"
+      ]
+    },
+    {
+      "encontro": 19,
+      "data": "2027-04-28",
+      "dia": "qua",
+      "horas": 2.0,
+      "tipo": "Aula",
+      "unidade": "U3",
+      "avaliacao": "",
+      "conteudo": "Modelos de autorização (aprofundamento e prática)",
+      "objetivos": [
+        "OE3"
+      ]
+    },
+    {
+      "encontro": 20,
+      "data": "2027-05-03",
+      "dia": "seg",
+      "horas": 2.0,
+      "tipo": "Aula",
+      "unidade": "U3",
+      "avaliacao": "",
+      "conteudo": "Criptografia simétrica e assimétrica",
+      "objetivos": [
+        "OE3"
+      ]
+    },
+    {
+      "encontro": 21,
+      "data": "2027-05-05",
+      "dia": "qua",
+      "horas": 2.0,
+      "tipo": "Aula",
+      "unidade": "U3",
+      "avaliacao": "",
+      "conteudo": "Hash, TLS e certificados",
+      "objetivos": [
+        "OE3"
+      ]
+    },
+    {
+      "encontro": 22,
+      "data": "2027-05-10",
+      "dia": "seg",
+      "horas": 2.0,
+      "tipo": "Aula",
+      "unidade": "U4",
+      "avaliacao": "",
+      "conteudo": "Requisitos e revisão de código seguros",
+      "objetivos": [
+        "OE4",
+        "OE5"
+      ]
+    },
+    {
+      "encontro": 23,
+      "data": "2027-05-12",
+      "dia": "qua",
+      "horas": 2.0,
+      "tipo": "Aula",
+      "unidade": "U4",
+      "avaliacao": "",
+      "conteudo": "Requisitos e revisão de código seguros (aprofundamento e prática)",
+      "objetivos": [
+        "OE4",
+        "OE5"
+      ]
+    },
+    {
+      "encontro": 24,
+      "data": "2027-05-17",
+      "dia": "seg",
+      "horas": 2.0,
+      "tipo": "Aula",
+      "unidade": "U4",
+      "avaliacao": "",
+      "conteudo": "Segurança no pipeline de entrega",
+      "objetivos": [
+        "OE4",
+        "OE5"
+      ]
+    },
+    {
+      "encontro": 25,
+      "data": "2027-05-19",
+      "dia": "qua",
+      "horas": 2.0,
+      "tipo": "Aula",
+      "unidade": "U4",
+      "avaliacao": "",
+      "conteudo": "Detecção e contenção de incidentes",
+      "objetivos": [
+        "OE4",
+        "OE5"
+      ]
+    },
+    {
+      "encontro": 26,
+      "data": "2027-05-24",
+      "dia": "seg",
+      "horas": 2.0,
+      "tipo": "Aula",
+      "unidade": "U4",
+      "avaliacao": "",
+      "conteudo": "Detecção e contenção de incidentes (aprofundamento e prática)",
+      "objetivos": [
+        "OE4",
+        "OE5"
+      ]
+    },
+    {
+      "encontro": 27,
+      "data": "2027-05-26",
+      "dia": "qua",
+      "horas": 2.0,
+      "tipo": "Aula",
+      "unidade": "U4",
+      "avaliacao": "",
+      "conteudo": "Simulação de resposta a incidentes",
+      "objetivos": [
+        "OE4",
+        "OE5"
+      ]
+    },
+    {
+      "encontro": 28,
+      "data": "2027-05-31",
+      "dia": "seg",
+      "horas": 2.0,
+      "tipo": "Revisão",
+      "unidade": "U3, U4",
+      "avaliacao": "A3",
+      "conteudo": "Revisão para Prova 2",
+      "objetivos": [
+        "OE3",
+        "OE5"
+      ]
+    },
+    {
+      "encontro": 29,
+      "data": "2027-06-02",
+      "dia": "qua",
+      "horas": 2.0,
+      "tipo": "Avaliação",
+      "unidade": "U3, U4",
+      "avaliacao": "A3",
+      "conteudo": "Prova 2",
+      "objetivos": [
+        "OE3",
+        "OE5"
+      ]
+    },
+    {
+      "encontro": 30,
+      "data": "2027-06-07",
+      "dia": "seg",
+      "horas": 2.0,
+      "tipo": "Reserva",
+      "unidade": "",
+      "avaliacao": "",
+      "conteudo": "Reserva: reposição, segunda chamada ou encerramento",
+      "objetivos": []
+    }
+  ],
+  "prazos": [
+    {
+      "avaliacao": "A2",
+      "titulo": "Projeto integrador",
+      "prazo": "2027-05-26"
+    }
+  ],
+  "sem_aula": [
+    {
+      "data": "2027-04-21",
+      "motivo": "Tiradentes"
+    }
+  ]
+}

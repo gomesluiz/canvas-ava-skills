@@ -1,0 +1,36 @@
+#!/usr/bin/env python3
+"""Gera dist/: um ZIP por skill e a versão só com instruções para o Microsoft 365 Copilot."""
+import re
+import shutil
+import sys
+import zipfile
+
+from comum import RAIZ, arquivos, ler_skill, listar_skills
+
+LIMITE_COPILOT = 8000
+AVISO = ("Você não executa scripts nesta plataforma. Siga sempre as instruções "
+         "\"sem execução de código\" e mostre os arquivos como blocos de código. "
+         "Os arquivos citados estão na sua base de conhecimento.\n\n")
+
+dist = RAIZ / "dist"
+shutil.rmtree(dist, ignore_errors=True)
+(dist / "zip").mkdir(parents=True)
+for pasta in listar_skills():
+    with zipfile.ZipFile(dist / "zip" / f"{pasta.name}.zip", "w", zipfile.ZIP_DEFLATED) as z:
+        for arquivo in arquivos(pasta):
+            z.write(arquivo, arquivo.relative_to(pasta.parent))
+
+    campos, corpo = ler_skill(pasta)
+    destino = dist / "m365-copilot" / pasta.name
+    (destino / "conhecimento").mkdir(parents=True)
+    for sub in ("references", "assets"):
+        for arquivo in arquivos(pasta / sub):
+            shutil.copyfile(arquivo, destino / "conhecimento" / f"{arquivo.stem}.txt")
+    corpo = re.sub(r"(?:references|assets)/([\w-]+)\.md", r"\1.txt", corpo)
+    instrucoes = AVISO + corpo + "\n"
+    if len(instrucoes) > LIMITE_COPILOT:
+        sys.exit(f"ERRO: {pasta.name}: {len(instrucoes)} caracteres; o limite é {LIMITE_COPILOT}.")
+    (destino / "instrucoes.txt").write_text(instrucoes, encoding="utf-8")
+    (destino / "descricao.txt").write_text(campos["description"] + "\n", encoding="utf-8")
+shutil.make_archive(str(dist / "m365-copilot"), "zip", dist, "m365-copilot")
+print(f"Pacotes gerados em {dist}")
