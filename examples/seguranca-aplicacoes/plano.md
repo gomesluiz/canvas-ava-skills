@@ -93,4 +93,4 @@ Veja [cronograma.md](cronograma.md).
 
 ## 9. Bibliografia
 
-[PENDENTE: gerar com canvas-bibliografia]
+[PENDENTE: gerar com canvas-ava-bibliografia]

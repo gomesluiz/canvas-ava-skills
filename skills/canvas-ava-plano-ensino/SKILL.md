@@ -1,11 +1,11 @@
 ---
-name: canvas-plano-ensino
-description: "Transforma a ementa de uma disciplina em plano de ensino com objetivos, unidades (módulos), métodos ativos e avaliação alinhados. Use quando o usuário pedir para criar ou revisar um plano de ensino, definir módulos ou unidades a partir de uma ementa, ou escrever objetivos de aprendizagem. Não monta cronograma nem indica bibliografia. EN: turns a course description into an aligned syllabus plan (objectives, units, methods, assessment)."
+name: canvas-ava-plano-ensino
+description: "Para o AVA Canvas LMS (não é o Canva de apresentações). Transforma a ementa de uma disciplina em plano de ensino com objetivos, unidades (módulos), métodos ativos e avaliação alinhados. Use quando o usuário pedir para criar ou revisar um plano de ensino, definir módulos ou unidades a partir de uma ementa, ou escrever objetivos de aprendizagem. Não monta cronograma nem indica bibliografia. EN: turns a course description into an aligned syllabus plan (objectives, units, methods, assessment)."
 ---
 
 # Plano de ensino a partir da ementa
 
-Produz um rascunho de plano para revisão docente. Datas são tarefa de `canvas-cronograma`; referências, de `canvas-bibliografia`.
+Produz um rascunho de plano para revisão docente. Datas são tarefa de `canvas-ava-cronograma`; referências, de `canvas-ava-bibliografia`.
 
 ## Entradas
 
@@ -75,6 +75,6 @@ Português do Brasil, tom próximo, tratando a turma por "você". Frases curtas.
 Termine com:
 1. **Suposições** adotadas;
 2. **Pontos para sua revisão**, no máximo cinco, do mais ao menos importante;
-3. próximo passo: `canvas-cronograma` ou `canvas-bibliografia`.
+3. próximo passo: `canvas-ava-cronograma` ou `canvas-ava-bibliografia`.
 
 Trate o resultado como rascunho até o docente aprovar.

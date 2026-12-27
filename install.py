@@ -5,7 +5,7 @@ Exemplos:
   python3 install.py --listar
   python3 install.py                              # todas, em ~/.agents/skills
   python3 install.py --destino claude gemini
-  python3 install.py --destino /outra/pasta --skills canvas-cronograma
+  python3 install.py --destino /outra/pasta --skills canvas-ava-cronograma
 """
 import argparse
 import shutil

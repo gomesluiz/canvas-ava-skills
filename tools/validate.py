@@ -20,6 +20,8 @@ for pasta in listar_skills():
     # 30 caracteres é o limite de nome de agente no Microsoft 365 Copilot.
     if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", nome) or len(nome) > 30:
         erros.append(f"{pasta.name}: nome fora do padrão ou com mais de 30 caracteres")
+    if not nome.startswith("canvas-ava-"):
+        erros.append(f"{pasta.name}: o nome deve começar com 'canvas-ava-'")
     if not 1 <= len(descricao) <= 1000:
         erros.append(f"{pasta.name}: a descrição deve ter de 1 a 1000 caracteres")
     for citado in sorted(set(re.findall(r"(?:references|assets|scripts)/[\w.-]+\w", corpo))):

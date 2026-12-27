@@ -1,6 +1,6 @@
 ---
-name: canvas-cronograma
-description: "Distribui as unidades e as avaliações de uma disciplina em um calendário de encontros, pulando feriados e recessos. Use quando o usuário pedir para montar ou refazer o cronograma de aulas e provas, encaixar unidades no semestre ou ajustar datas para um novo período. Exige unidades já definidas. EN: schedules course units and exams across class dates, skipping holidays."
+name: canvas-ava-cronograma
+description: "Para o AVA Canvas LMS (não é o Canva de apresentações). Distribui as unidades e as avaliações de uma disciplina em um calendário de encontros, pulando feriados e recessos. Use quando o usuário pedir para montar ou refazer o cronograma de aulas e provas, encaixar unidades no semestre ou ajustar datas para um novo período. Exige unidades já definidas. EN: schedules course units and exams across class dates, skipping holidays."
 ---
 
 # Cronograma de aulas e avaliações

@@ -2,15 +2,17 @@
 
 Agent Skills em português para planejar disciplinas e produzir conteúdo para o Canvas LMS. [English version](README.en.md)
 
+O prefixo `canvas-ava` indica o ambiente virtual de aprendizagem Canvas LMS, e não o Canva, de apresentações.
+
 Cada skill resolve uma tarefa, funciona sozinha e entrega um **rascunho para revisão docente**.
 
 ## Skills disponíveis
 
 | Skill | O que faz | Peça assim |
 |---|---|---|
-| [canvas-plano-ensino](skills/canvas-plano-ensino/SKILL.md) | Ementa → objetivos, unidades, métodos e avaliação | "Crie o plano de ensino desta ementa" |
-| [canvas-cronograma](skills/canvas-cronograma/SKILL.md) | Unidades e provas → calendário sem feriados | "Monte o cronograma, segundas e quartas" |
-| [canvas-bibliografia](skills/canvas-bibliografia/SKILL.md) | Indica e verifica obras, em ABNT | "Indique a bibliografia do plano" |
+| [canvas-ava-plano-ensino](skills/canvas-ava-plano-ensino/SKILL.md) | Ementa → objetivos, unidades, métodos e avaliação | "Crie o plano de ensino desta ementa" |
+| [canvas-ava-cronograma](skills/canvas-ava-cronograma/SKILL.md) | Unidades e provas → calendário sem feriados | "Monte o cronograma, segundas e quartas" |
+| [canvas-ava-bibliografia](skills/canvas-ava-bibliografia/SKILL.md) | Indica e verifica obras, em ABNT | "Indique a bibliografia do plano" |
 
 Fluxo sugerido: plano → cronograma → bibliografia. Veja um [exemplo de plano](examples/seguranca-aplicacoes/plano.md) com o [cronograma gerado](examples/seguranca-aplicacoes/cronograma.md).
 
@@ -52,7 +54,7 @@ Sem scripts, somas, datas e referências são conferidas pelo modelo. Revise-as 
 
 ## Adaptar o modelo de plano
 
-Edite `skills/canvas-plano-ensino/assets/modelo-plano.md` e reinstale com `--atualizar`. Seções marcadas como OPCIONAL podem ser removidas.
+Edite `skills/canvas-ava-plano-ensino/assets/modelo-plano.md` e reinstale com `--atualizar`. Seções marcadas como OPCIONAL podem ser removidas.
 
 ## Limites
 

@@ -58,11 +58,11 @@
 
 ## 8. Cronograma
 
-[PENDENTE: gerar com canvas-cronograma]
+[PENDENTE: gerar com canvas-ava-cronograma]
 
 ## 9. Bibliografia
 
-[PENDENTE: gerar com canvas-bibliografia]
+[PENDENTE: gerar com canvas-ava-bibliografia]
 
 ### Básica
 ### Complementar

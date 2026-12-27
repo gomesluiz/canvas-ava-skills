@@ -19,9 +19,9 @@ def carregar(skill, script):
     return modulo
 
 
-V = carregar("canvas-plano-ensino", "validar_plano")
-C = carregar("canvas-cronograma", "gerar_cronograma")
-B = carregar("canvas-bibliografia", "verificar_referencias")
+V = carregar("canvas-ava-plano-ensino", "validar_plano")
+C = carregar("canvas-ava-cronograma", "gerar_cronograma")
+B = carregar("canvas-ava-bibliografia", "verificar_referencias")
 
 
 class Base(unittest.TestCase):
@@ -176,7 +176,7 @@ class Instalador(unittest.TestCase):
     def test_instala_e_nao_sobrescreve(self):
         with tempfile.TemporaryDirectory() as d:
             self.assertEqual(self.rodar("--destino", d).returncode, 0)
-            alvo = Path(d) / "canvas-cronograma" / "SKILL.md"
+            alvo = Path(d) / "canvas-ava-cronograma" / "SKILL.md"
             alvo.write_text("editado")
             self.assertIn("PULADA", self.rodar("--destino", d).stdout)
             self.assertEqual(alvo.read_text(), "editado")

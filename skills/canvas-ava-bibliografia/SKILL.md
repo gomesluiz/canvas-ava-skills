@@ -1,6 +1,6 @@
 ---
-name: canvas-bibliografia
-description: "Indica e verifica a bibliografia básica e complementar de uma disciplina, formatada em ABNT, sem inventar referências. Use quando o usuário pedir bibliografia para um plano de ensino, sugestões de livros e artigos por unidade ou conferência de referências existentes (ISBN, DOI, acervo). EN: suggests and verifies course readings, formatted in the Brazilian ABNT style."
+name: canvas-ava-bibliografia
+description: "Para o AVA Canvas LMS (não é o Canva de apresentações). Indica e verifica a bibliografia básica e complementar de uma disciplina, formatada em ABNT, sem inventar referências. Use quando o usuário pedir bibliografia para um plano de ensino, sugestões de livros e artigos por unidade ou conferência de referências existentes (ISBN, DOI, acervo). EN: suggests and verifies course readings, formatted in the Brazilian ABNT style."
 ---
 
 # Bibliografia básica e complementar

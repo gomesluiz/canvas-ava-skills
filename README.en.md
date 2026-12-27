@@ -2,13 +2,15 @@
 
 Agent Skills for planning courses and producing Canvas LMS content. Skill instructions and output are in Brazilian Portuguese. [Versão em português](README.md)
 
+The `canvas-ava` prefix refers to the Canvas LMS (AVA is Portuguese for virtual learning environment), not the Canva design tool.
+
 Each skill does one job, works on its own, and returns a **draft for the instructor to review**.
 
 | Skill | What it does |
 |---|---|
-| [canvas-plano-ensino](skills/canvas-plano-ensino/SKILL.md) | Course description → objectives, units, methods and assessment |
-| [canvas-cronograma](skills/canvas-cronograma/SKILL.md) | Units and exams → class calendar, skipping Brazilian national holidays |
-| [canvas-bibliografia](skills/canvas-bibliografia/SKILL.md) | Suggests and verifies readings, formatted in ABNT style |
+| [canvas-ava-plano-ensino](skills/canvas-ava-plano-ensino/SKILL.md) | Course description → objectives, units, methods and assessment |
+| [canvas-ava-cronograma](skills/canvas-ava-cronograma/SKILL.md) | Units and exams → class calendar, skipping Brazilian national holidays |
+| [canvas-ava-bibliografia](skills/canvas-ava-bibliografia/SKILL.md) | Suggests and verifies readings, formatted in ABNT style |
 
 ## Install
 
