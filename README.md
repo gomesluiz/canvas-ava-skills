@@ -64,7 +64,7 @@ python3 -m unittest discover tests
 python3 tools/build.py
 ```
 
-Para publicar uma versão, envie uma tag `v*`: o GitHub Actions testa, gera os pacotes e cria a release.
+Para publicar uma versão, crie uma release no GitHub com uma tag nova `v*` (ou envie a tag): o GitHub Actions testa, gera os pacotes e os anexa à release.
 
 ## Licença
 

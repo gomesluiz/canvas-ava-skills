@@ -33,6 +33,9 @@ jobs:
         with:
           python-version: "3.10"
       - run: python tools/build.py
-      - run: gh release create "$GITHUB_REF_NAME" dist/zip/*.zip dist/m365-copilot.zip --generate-notes
+      # A release pode já existir, se foi criada pelo site do GitHub.
+      - run: |
+          gh release view "$GITHUB_REF_NAME" || gh release create "$GITHUB_REF_NAME" --generate-notes
+          gh release upload "$GITHUB_REF_NAME" dist/zip/*.zip dist/m365-copilot.zip --clobber
         env:
           GH_TOKEN: ${{ github.token }}
