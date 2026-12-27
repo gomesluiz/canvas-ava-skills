@@ -13,10 +13,12 @@ Cada skill resolve uma tarefa, funciona sozinha e entrega um **rascunho para rev
 | [canvas-ava-plano-ensino](skills/canvas-ava-plano-ensino/SKILL.md) | Ementa → objetivos, unidades, métodos e avaliação | "Crie o plano de ensino desta ementa" |
 | [canvas-ava-cronograma](skills/canvas-ava-cronograma/SKILL.md) | Unidades e provas → calendário sem feriados | "Monte o cronograma, segundas e quartas" |
 | [canvas-ava-bibliografia](skills/canvas-ava-bibliografia/SKILL.md) | Indica e verifica obras, em ABNT | "Indique a bibliografia do plano" |
+| [canvas-ava-modulos](skills/canvas-ava-modulos/SKILL.md) | Plano → estrutura de módulos do Canvas | "Estruture os módulos deste plano" |
+| [canvas-ava-roteiro-aula](skills/canvas-ava-roteiro-aula/SKILL.md) | Roteiro de um encontro ou vídeo | "Crie o roteiro do encontro 5, 100 minutos" |
 
-Fluxo sugerido: plano → cronograma → bibliografia. Veja um [exemplo de plano](examples/seguranca-aplicacoes/plano.md) com o [cronograma gerado](examples/seguranca-aplicacoes/cronograma.md).
+Fluxo sugerido: plano → cronograma → bibliografia → módulos → roteiros. Veja um [exemplo de plano](examples/seguranca-aplicacoes/plano.md) com o [cronograma gerado](examples/seguranca-aplicacoes/cronograma.md).
 
-**Próximas:** módulos, página HTML, roteiro de aula, página inicial, empacotamento (QTI e IMSCC), publicação via API, questões ENADE, rubrica e feedback.
+**Próximas:** página HTML, página inicial, empacotamento (QTI e IMSCC), publicação via API, questões ENADE, rubrica e feedback.
 
 ## Instalação
 

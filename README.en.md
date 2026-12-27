@@ -11,6 +11,8 @@ Each skill does one job, works on its own, and returns a **draft for the instruc
 | [canvas-ava-plano-ensino](skills/canvas-ava-plano-ensino/SKILL.md) | Course description → objectives, units, methods and assessment |
 | [canvas-ava-cronograma](skills/canvas-ava-cronograma/SKILL.md) | Units and exams → class calendar, skipping Brazilian national holidays |
 | [canvas-ava-bibliografia](skills/canvas-ava-bibliografia/SKILL.md) | Suggests and verifies readings, formatted in ABNT style |
+| [canvas-ava-modulos](skills/canvas-ava-modulos/SKILL.md) | Course plan → Canvas module structure |
+| [canvas-ava-roteiro-aula](skills/canvas-ava-roteiro-aula/SKILL.md) | Script for one class or one video |
 
 The course plan template is fully customizable: see [PERSONALIZAR.md](PERSONALIZAR.md) (in Portuguese).
 

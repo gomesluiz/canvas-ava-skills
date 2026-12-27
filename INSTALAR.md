@@ -31,10 +31,12 @@ Você não precisa de terminal nem de programação. Use um **computador**, não
    - [Plano de ensino](https://github.com/gomesluiz/canvas-ava-skills/releases/latest/download/gemini-canvas-ava-plano-ensino.zip)
    - [Cronograma](https://github.com/gomesluiz/canvas-ava-skills/releases/latest/download/gemini-canvas-ava-cronograma.zip)
    - [Bibliografia](https://github.com/gomesluiz/canvas-ava-skills/releases/latest/download/gemini-canvas-ava-bibliografia.zip)
+   - [Módulos](https://github.com/gomesluiz/canvas-ava-skills/releases/latest/download/gemini-canvas-ava-modulos.zip)
+   - [Roteiro de aula](https://github.com/gomesluiz/canvas-ava-skills/releases/latest/download/gemini-canvas-ava-roteiro-aula.zip)
 2. Entre em [gemini.google.com](https://gemini.google.com). Se a conta da instituição não mostrar as skills, tente com a pessoal.
 3. Abra **Customize** (Personalizar) → **Skills** → **Create** (Criar) → **Upload** (Enviar).
 4. Escolha um dos arquivos, confira e clique em **Create**.
-5. Repita os passos 3 e 4 com os outros dois e vá para [Teste](#teste).
+5. Repita os passos 3 e 4 com os outros e vá para [Teste](#teste).
 
 Use os arquivos desta lista, que começam com `gemini-`. O Gemini recusa os outros, porque contêm scripts. Como aqui os cálculos são feitos pelo próprio modelo, confira somas e datas com atenção.
 
@@ -77,6 +79,8 @@ Depois, é só conversar:
 | Plano de ensino | "Crie o plano de ensino desta ementa" e anexe o arquivo |
 | Cronograma | "Monte o cronograma, segundas e quartas, de 22/02 a 07/06" |
 | Bibliografia | "Indique a bibliografia deste plano" |
+| Módulos do Canvas | "Estruture os módulos a partir deste plano" |
+| Roteiro de aula | "Crie o roteiro do encontro 5, com 100 minutos" |
 
 Na bibliografia, obras com `[VERIFICAR]` precisam ser conferidas por você na biblioteca ou no site da editora. Isso é comum no Gemini e no Copilot e pode ocorrer no Claude, porque a ferramenta nem sempre tem acesso às bases de livros.
 

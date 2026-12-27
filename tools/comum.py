@@ -7,7 +7,8 @@ SKILLS = RAIZ / "skills"
 
 # Arquivo em shared/ -> skills que recebem uma cópia em references/
 COMPARTILHADOS = {
-    "formato-plano.md": ["canvas-ava-plano-ensino", "canvas-ava-cronograma", "canvas-ava-bibliografia"],
+    "formato-plano.md": ["canvas-ava-plano-ensino", "canvas-ava-cronograma", "canvas-ava-bibliografia", "canvas-ava-modulos"],
+    "formato-modulos.md": ["canvas-ava-modulos"],
 }
 
 
