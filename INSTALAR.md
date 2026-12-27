@@ -28,13 +28,15 @@ Você não precisa de terminal nem de programação. Use um **computador**, não
 ## Gemini
 
 1. Baixe os arquivos, sem descompactar:
-   - [Plano de ensino](https://github.com/gomesluiz/canvas-ava-skills/releases/latest/download/canvas-ava-plano-ensino.zip)
-   - [Cronograma](https://github.com/gomesluiz/canvas-ava-skills/releases/latest/download/canvas-ava-cronograma.zip)
-   - [Bibliografia](https://github.com/gomesluiz/canvas-ava-skills/releases/latest/download/canvas-ava-bibliografia.zip)
+   - [Plano de ensino](https://github.com/gomesluiz/canvas-ava-skills/releases/latest/download/gemini-canvas-ava-plano-ensino.zip)
+   - [Cronograma](https://github.com/gomesluiz/canvas-ava-skills/releases/latest/download/gemini-canvas-ava-cronograma.zip)
+   - [Bibliografia](https://github.com/gomesluiz/canvas-ava-skills/releases/latest/download/gemini-canvas-ava-bibliografia.zip)
 2. Entre em [gemini.google.com](https://gemini.google.com). Se a conta da instituição não mostrar as skills, tente com a pessoal.
 3. Abra **Customize** (Personalizar) → **Skills** → **Create** (Criar) → **Upload** (Enviar).
 4. Escolha um dos arquivos, confira e clique em **Create**.
 5. Repita os passos 3 e 4 com os outros dois e vá para [Teste](#teste).
+
+Use os arquivos desta lista, que começam com `gemini-`. O Gemini recusa os outros, porque contêm scripts. Como aqui os cálculos são feitos pelo próprio modelo, confira somas e datas com atenção.
 
 ## Microsoft 365 Copilot
 
@@ -87,6 +89,7 @@ O resultado é sempre um rascunho. Revise antes de usar e não envie dados pesso
 | Problema | O que fazer |
 |---|---|
 | O link de download não abre | Peça o arquivo a quem indicou este guia |
+| O Gemini avisa que a skill contém código ou scripts | Baixe o arquivo que começa com `gemini-` |
 | O envio do ZIP deu erro | Baixe de novo e envie sem descompactar. Alguns navegadores, como o Safari, descompactam sozinhos |
 | A resposta ignora a skill | Abra uma conversa nova, confira se a skill está ligada e comece com "Use a skill canvas-ava-plano-ensino" |
 | A opção não aparece na tela | Confira se está no computador. Em conta institucional, fale com o suporte de TI |

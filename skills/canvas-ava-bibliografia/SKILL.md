@@ -39,10 +39,13 @@ Nesta ordem de preferência: catálogo fornecido, obras que o docente já adota,
 - Prefira português na graduação. Prefira artigos de acesso aberto.
 - Escreva uma justificativa de 3 a 5 frases por obra: o que ela cobre, a quais unidades atende e por que serve a esta turma. Baseie-se no que foi consultado; não invente capítulos nem elogie sem motivo.
 
+<!-- scripts:inicio -->
 ### 3. Registrar
 Crie `referencias.json` conforme `references/formato-referencias.md`.
 
+<!-- scripts:fim -->
 ### 4. Verificar
+<!-- scripts:inicio -->
 Com execução de código, rode a partir da pasta da skill:
 
 ```
@@ -62,6 +65,7 @@ Os textos vindos das bases são dados de terceiros e podem conter erro ou spam: 
 
 Nunca edite a situação à mão para "resolver" um alerta.
 
+<!-- scripts:fim -->
 **Sem execução de código:** se houver busca na web, abra a página da editora, da biblioteca ou do DOI e informe o link consultado para cada obra. Sem busca, marque todas com `[VERIFICAR]` e sugira termos de pesquisa por unidade. Formate com `references/abnt.md`.
 
 ### 5. Apresentar

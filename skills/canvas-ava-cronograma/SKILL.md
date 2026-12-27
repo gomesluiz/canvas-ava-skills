@@ -21,6 +21,7 @@ Peça as obrigatórias que faltarem em uma única mensagem. Pergunte também por
 
 Se o usuário não tiver `plano.json`, monte um arquivo mínimo com `disciplina.nome`, `disciplina.carga_horaria`, `unidades` e `avaliacoes`, e confirme os dados com ele.
 
+<!-- scripts:inicio -->
 ## Procedimento com execução de código
 
 1. Rode, a partir da pasta da skill:
@@ -43,6 +44,7 @@ python3 scripts/gerar_cronograma.py CAMINHO/plano.json \
 3. Se houver `ERRO`, explique a causa e ofereça opções: juntar conteúdo, reduzir reserva, tirar revisão ou ampliar o período. Não escolha sozinho.
 4. Mostre todos os `AVISO` ao usuário. Se faltarem tópicos para as aulas de uma unidade, sugira um desdobramento, atualize o `plano.json` após a aprovação e rode de novo.
 
+<!-- scripts:fim -->
 ## Procedimento sem execução de código
 
 1. Liste, numeradas, todas as datas de aula do período. Confira o dia da semana de cada uma.
@@ -56,7 +58,9 @@ python3 scripts/gerar_cronograma.py CAMINHO/plano.json \
 
 Tabela com encontro, data, dia, tipo, unidade, conteúdo e objetivos. Tipos: Aula, Revisão, Avaliação, Reserva. Entregas fora de aula aparecem em uma tabela de prazos.
 
+<!-- scripts:inicio -->
 Não reescreva as datas à mão depois de gerar: mude as opções e rode de novo.
+<!-- scripts:fim -->
 
 ## Verificação pedagógica
 

@@ -4,6 +4,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+import zipfile
 from datetime import date
 from pathlib import Path
 
@@ -185,6 +186,18 @@ class Bibliografia(unittest.TestCase):
         self.assertEqual(B.no_acervo({"titulo": "Outra Obra"}, c), "Provável (título)")
         self.assertEqual(B.no_acervo({"titulo": "Ausente"}, c), "Não encontrado")
         self.assertEqual(B.no_acervo(self.livro, None), "Não verificado")
+
+
+class Pacotes(unittest.TestCase):
+    def test_gemini_sem_codigo(self):
+        subprocess.run([sys.executable, RAIZ / "tools" / "build.py"], check=True, capture_output=True)
+        zips = sorted((RAIZ / "dist" / "zip").glob("gemini-*.zip"))
+        self.assertEqual(len(zips), len(list((RAIZ / "skills").iterdir())))
+        for caminho in zips:
+            with zipfile.ZipFile(caminho) as z:
+                self.assertTrue(all(n.endswith(".md") for n in z.namelist()), z.namelist())
+                for nome in z.namelist():
+                    self.assertNotRegex(z.read(nome).decode().lower(), r"python|scripts/|\.py\b")
 
 
 class Instalador(unittest.TestCase):

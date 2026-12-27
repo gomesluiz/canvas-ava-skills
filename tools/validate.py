@@ -3,7 +3,7 @@
 import re
 import sys
 
-from comum import COMPARTILHADOS, RAIZ, SKILLS, ler_skill, listar_skills
+from comum import COMPARTILHADOS, RAIZ, SKILLS, corpo_sem_scripts, ler_skill, listar_skills
 
 erros = []
 for pasta in listar_skills():
@@ -24,13 +24,17 @@ for pasta in listar_skills():
         erros.append(f"{pasta.name}: o nome deve começar com 'canvas-ava-'")
     if not 1 <= len(descricao) <= 1000:
         erros.append(f"{pasta.name}: a descrição deve ter de 1 a 1000 caracteres")
+    try:
+        corpo_sem_scripts(corpo)
+    except ValueError as e:
+        erros.append(f"{pasta.name}: {e}")
     for citado in sorted(set(re.findall(r"(?:references|assets|scripts)/[\w.-]+\w", corpo))):
         if not (pasta / citado).is_file():
             erros.append(f"{pasta.name}: cita {citado}, que não existe")
 
 guia = (RAIZ / "INSTALAR.md").read_text(encoding="utf-8")
 for pasta in listar_skills():
-    if f"/{pasta.name}.zip" not in guia:
+    if f"/gemini-{pasta.name}.zip" not in guia:
         erros.append(f"INSTALAR.md: falta o link de download de {pasta.name}")
 
 for nome, skills in COMPARTILHADOS.items():

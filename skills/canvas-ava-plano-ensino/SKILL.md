@@ -59,6 +59,7 @@ Para cada unidade, escolha uma ou duas estratégias em `references/metodologias-
 Os dados comuns devem ser iguais nos dois arquivos. O que o modelo não mostra, como tópicos e horas por unidade, fica só no `plano.json`, usado pelas outras skills. Deixe bibliografia e cronograma, se houver, com `[PENDENTE]`.
 
 ### 8. Verificar
+<!-- scripts:inicio -->
 Com execução de código, rode a partir da pasta da skill:
 
 ```
@@ -66,6 +67,7 @@ python3 scripts/validar_plano.py CAMINHO/plano.json
 ```
 
 Corrija os erros e rode de novo. Mostre os avisos ao usuário.
+<!-- scripts:fim -->
 
 **Sem execução de código**, confira à mão e mostre o resultado de cada item:
 - soma das horas das unidades = carga horária total;
