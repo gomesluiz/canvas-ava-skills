@@ -14,7 +14,9 @@ Each skill does one job, works on its own, and returns a **draft for the instruc
 
 ## Install
 
-**Local agents** (Python 3.10+, no extra packages):
+**No terminal needed:** in Claude, open *Plugins > Add > Add marketplace* and paste `https://github.com/gomesluiz/canvas-ava-skills`. For Gemini and Microsoft 365 Copilot, follow the [step-by-step guide](INSTALAR.md) (in Portuguese). For ChatGPT (eligible plans), upload the ZIPs from [Releases](https://github.com/gomesluiz/canvas-ava-skills/releases/latest) under *Skills > Add*.
+
+**Command line** (Python 3.10+, no extra packages):
 
 ```bash
 python3 install.py                     # all skills, into ~/.agents/skills
@@ -24,10 +26,6 @@ python3 install.py --destino /path     # any other agent
 ```
 
 Add `--atualizar` to replace installed copies, or `--simular` for a dry run.
-
-**Claude, Gemini and ChatGPT on the web:** download the ZIPs from *Releases*, or run `python3 tools/build.py`, then upload each skill in the product's skills settings. For Gemini, unzip first and upload the folder. Availability depends on your plan.
-
-**Microsoft 365 Copilot:** create one agent per skill from `dist/m365-copilot/`, pasting `descricao.txt` and `instrucoes.txt` and uploading the files in `conhecimento/`. This version runs no scripts, so check sums, dates and references carefully.
 
 ## License
 

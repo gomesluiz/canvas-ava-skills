@@ -20,11 +20,23 @@ Fluxo sugerido: plano → cronograma → bibliografia. Veja um [exemplo de plano
 
 ## Instalação
 
-### Agentes locais (Claude Code, Gemini CLI, Codex e outros)
+### Sem conhecimento técnico
 
-Requer Python 3.10 ou superior, sem pacotes adicionais. Dentro da pasta do repositório:
+**Siga o [guia passo a passo](INSTALAR.md)** para Claude, Gemini e Microsoft 365 Copilot. Não usa terminal.
+
+No Claude, basta adicionar `https://github.com/gomesluiz/canvas-ava-skills` em *Plugins > Add > Add marketplace*.
+
+### ChatGPT
+
+Nos planos Business, Enterprise, Healthcare e Edu, conforme o administrador: *Skills > Add > Upload from your computer*, com os ZIPs da página de [Releases](https://github.com/gomesluiz/canvas-ava-skills/releases/latest).
+
+### Linha de comando (Claude Code, Gemini CLI, Codex e outros)
+
+Requer Python 3.10 ou superior, sem pacotes adicionais:
 
 ```bash
+git clone https://github.com/gomesluiz/canvas-ava-skills.git
+cd canvas-ava-skills
 python3 install.py                     # todas, em ~/.agents/skills
 python3 install.py --destino claude    # Claude Code, em ~/.claude/skills
 python3 install.py --destino gemini    # Gemini CLI, em ~/.gemini/skills
@@ -32,25 +44,6 @@ python3 install.py --destino /caminho  # outro agente
 ```
 
 Para atualizar, rode `git pull` e repita o comando com `--atualizar`. Isso substitui a pasta de cada skill, inclusive suas edições. Use `--simular` para ver antes o que será feito.
-
-### Claude, Gemini e ChatGPT na web
-
-Baixe os ZIPs da página de *Releases* ou gere-os com `python3 tools/build.py` (pasta `dist/zip`). Os menus mudam com frequência; estes eram os caminhos em dezembro de 2026:
-
-- **Claude** (inclui o plano gratuito): ative a execução de código em *Settings > Capabilities* e envie cada ZIP em *Customize > Skills > + > Create skill > Upload a skill*.
-- **Gemini:** no app web, crie uma skill por envio de arquivos e escolha a pasta da skill, já descompactada.
-- **ChatGPT** (planos Business, Enterprise, Healthcare e Edu, conforme o administrador): *Skills > Add > Upload from your computer*.
-
-### Microsoft 365 Copilot
-
-Usa uma versão só com instruções, sem scripts. Crie **um agente por skill** no Agent Builder, com os arquivos de `dist/m365-copilot/NOME-DA-SKILL`:
-
-1. nome: o nome da skill;
-2. descrição: conteúdo de `descricao.txt`;
-3. instruções: conteúdo de `instrucoes.txt`;
-4. conhecimento: arquivos da pasta `conhecimento/`.
-
-Sem scripts, somas, datas e referências são conferidas pelo modelo. Revise-as com mais cuidado.
 
 ## Adaptar o modelo de plano
 

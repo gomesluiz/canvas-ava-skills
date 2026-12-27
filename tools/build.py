@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Gera dist/: um ZIP por skill e a versão só com instruções para o Microsoft 365 Copilot."""
+"""Gera dist/: um ZIP por skill, o plugin do Claude e a versão só com instruções para o Microsoft 365 Copilot."""
 import re
 import shutil
 import sys
@@ -32,5 +32,9 @@ for pasta in listar_skills():
         sys.exit(f"ERRO: {pasta.name}: {len(instrucoes)} caracteres; o limite é {LIMITE_COPILOT}.")
     (destino / "instrucoes.txt").write_text(instrucoes, encoding="utf-8")
     (destino / "descricao.txt").write_text(campos["description"] + "\n", encoding="utf-8")
+# Plugin do Claude: todas as skills em um único arquivo.
+with zipfile.ZipFile(dist / "zip" / "canvas-ava-claude.zip", "w", zipfile.ZIP_DEFLATED) as z:
+    for arquivo in [RAIZ / ".claude-plugin" / "plugin.json", RAIZ / "LICENSE", *arquivos(RAIZ / "skills")]:
+        z.write(arquivo, arquivo.relative_to(RAIZ))
 shutil.make_archive(str(dist / "m365-copilot"), "zip", dist, "m365-copilot")
 print(f"Pacotes gerados em {dist}")

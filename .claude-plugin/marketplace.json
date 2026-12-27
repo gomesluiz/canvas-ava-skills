@@ -1,0 +1,12 @@
+{
+  "name": "canvas-ava-skills",
+  "owner": {"name": "canvas-ava-skills contributors"},
+  "description": "Skills em português para o AVA Canvas LMS.",
+  "plugins": [
+    {
+      "name": "canvas-ava",
+      "source": "./",
+      "description": "Planejamento de disciplinas e conteúdo para o AVA Canvas LMS (não é o Canva de apresentações)."
+    }
+  ]
+}

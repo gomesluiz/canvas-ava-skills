@@ -28,6 +28,11 @@ for pasta in listar_skills():
         if not (pasta / citado).is_file():
             erros.append(f"{pasta.name}: cita {citado}, que não existe")
 
+guia = (RAIZ / "INSTALAR.md").read_text(encoding="utf-8")
+for pasta in listar_skills():
+    if f"/{pasta.name}.zip" not in guia:
+        erros.append(f"INSTALAR.md: falta o link de download de {pasta.name}")
+
 for nome, skills in COMPARTILHADOS.items():
     original = (RAIZ / "shared" / nome).read_bytes()
     for skill in skills:
